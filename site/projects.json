@@ -122,7 +122,10 @@
     "blurb": "Applies unified and context diffs to your files, with backups, rejects and --dry-run. Pairs with GNU diffutils.",
     "try": "$ patch \"-p1\" \"-i\" FIX.DIFF",
     "status": "released",
-    "setup": "$ @PATCH$ROOT:[000000]PATCH$SETUP.COM"
+    "setup": "$ @PATCH$ROOT:[000000]PATCH$SETUP.COM",
+    "notes": [
+      "Security: 2.8.1-vms1 fixes CVE-2026-115207 and an OpenVMS file name escape; IA64 (2.8) has no fix yet"
+    ]
   },
   {
     "repo": "vms-gzip",
