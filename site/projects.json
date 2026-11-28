@@ -42,7 +42,10 @@
     "requires": "VSI SSL3 kit",
     "try": "$ curl \"-sSLO\" https://openvms.issinoho.com/",
     "status": "released",
-    "setup": "$ @VMSCURL$ROOT:[000000]VMSCURL$SETUP.COM"
+    "setup": "$ @VMSCURL$ROOT:[000000]VMSCURL$SETUP.COM",
+    "notes": [
+      "Security: 8.23.0-vms2 keeps -O and -OJ names in the directory; IA64 has no fix yet"
+    ]
   },
   {
     "repo": "vms-wget",
@@ -54,7 +57,10 @@
     "requires": "VSI SSL3 kit",
     "try": "$ wget \"--mirror\" https://openvms.issinoho.com/",
     "status": "released",
-    "setup": "$ @WGET$ROOT:[000000]WGET$SETUP.COM"
+    "setup": "$ @WGET$ROOT:[000000]WGET$SETUP.COM",
+    "notes": [
+      "Security: 1.25.0-vms5 keeps names from servers in the directory; IA64 has no fix yet"
+    ]
   },
   {
     "repo": "vms-m4",
@@ -136,7 +142,10 @@
     "blurb": "gzip, gunzip and zcat. VMS text files are compressed as text, so gzip -l agrees with Linux and the .gz unpacks anywhere; gzip -r takes [.dir] as well as Unix names.",
     "try": "$ gzip \"-k\" REPORT.TXT",
     "status": "released",
-    "setup": "$ @GZIP$ROOT:[000000]GZIP$SETUP.COM"
+    "setup": "$ @GZIP$ROOT:[000000]GZIP$SETUP.COM",
+    "notes": [
+      "Security: 1.15-vms3 keeps names stored in files (-N) in the directory; IA64 has no fix yet"
+    ]
   },
   {
     "repo": "vms-tar",
@@ -147,7 +156,10 @@
     "blurb": "GNU tar with -z, -j, -J and --zstd through the family's compressor kits. Takes [.dir] as well as Unix names and archives VMS text files as lines with exact sizes, so any tar can read the result.",
     "try": "$ tar \"-czvf\" WEB.TAR.GZ [.www]",
     "status": "released",
-    "setup": "$ @TAR$ROOT:[000000]TAR$SETUP.COM"
+    "setup": "$ @TAR$ROOT:[000000]TAR$SETUP.COM",
+    "notes": [
+      "Security: 1.35-vms2 keeps archive member names in the directory; IA64 has no fix yet"
+    ]
   },
   {
     "repo": "vms-findutils",
