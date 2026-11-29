@@ -144,7 +144,7 @@
     "status": "released",
     "setup": "$ @GZIP$ROOT:[000000]GZIP$SETUP.COM",
     "notes": [
-      "Security: 1.15-vms3 keeps names stored in files (-N) in the directory; IA64 has no fix yet"
+      "Security: 1.15-vms3 keeps names stored in files (-N) in the directory"
     ]
   },
   {
@@ -158,7 +158,7 @@
     "status": "released",
     "setup": "$ @TAR$ROOT:[000000]TAR$SETUP.COM",
     "notes": [
-      "Security: 1.35-vms2 keeps archive member names in the directory; IA64 has no fix yet"
+      "Security: 1.35-vms2 keeps archive member names in the directory"
     ]
   },
   {
