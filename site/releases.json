@@ -1,629 +1,3079 @@
 {
-  "generated": "2026-10-23T21:21:45Z",
+  "generated": "2026-12-08T10:21:26Z",
   "releases": {
-    "vms-grep": {
-      "tag_name": "v3.12-vms3",
-      "name": "GNU grep 3.12 for OpenVMS (vms3)",
-      "published_at": "2026-10-03T13:53:05Z",
-      "html_url": "https://github.com/issinoho/vms-grep/releases/tag/v3.12-vms3",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-GREP-V0312-3-1.PCSI",
-          "size": 1671168,
-          "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms3/ISSINOHO-I64VMS-GREP-V0312-3-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-GREP-V0312-3-1.PCSI",
-          "size": 1368064,
-          "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms3/ISSINOHO-X86VMS-GREP-V0312-3-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 204,
-          "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms3/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-sed": {
-      "tag_name": "v4.10-vms1",
-      "name": "GNU sed 4.10 for OpenVMS (vms1)",
-      "published_at": "2026-10-03T18:51:39Z",
-      "html_url": "https://github.com/issinoho/vms-sed/releases/tag/v4.10-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-SED-V0410-1-1.PCSI",
-          "size": 745472,
-          "browser_download_url": "https://github.com/issinoho/vms-sed/releases/download/v4.10-vms1/ISSINOHO-I64VMS-SED-V0410-1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-SED-V0410-1-1.PCSI",
-          "size": 671744,
-          "browser_download_url": "https://github.com/issinoho/vms-sed/releases/download/v4.10-vms1/ISSINOHO-X86VMS-SED-V0410-1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 202,
-          "browser_download_url": "https://github.com/issinoho/vms-sed/releases/download/v4.10-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-awk": {
-      "tag_name": "v5.4.1-vms1",
-      "name": "GNU awk (gawk) 5.4.1 for OpenVMS (vms1)",
-      "published_at": "2026-10-03T20:32:24Z",
-      "html_url": "https://github.com/issinoho/vms-awk/releases/tag/v5.4.1-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-GAWK-V0504-1E1-1.PCSI",
-          "size": 3325952,
-          "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.1-vms1/ISSINOHO-I64VMS-GAWK-V0504-1E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-GAWK-V0504-1E1-1.PCSI",
-          "size": 2048000,
-          "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.1-vms1/ISSINOHO-X86VMS-GAWK-V0504-1E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 208,
-          "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.1-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-curl": {
-      "tag_name": "v8.22.0-vms2",
-      "name": "curl 8.22.0 for OpenVMS (vms2)",
-      "published_at": "2026-10-05T13:30:39Z",
-      "html_url": "https://github.com/issinoho/vms-curl/releases/tag/v8.22.0-vms2",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-VMSCURL-V0822-0E2-1.PCSI",
-          "size": 5259264,
-          "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms2/ISSINOHO-I64VMS-VMSCURL-V0822-0E2-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-VMSCURL-V0822-0E2-1.PCSI",
-          "size": 3702784,
-          "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms2/ISSINOHO-X86VMS-VMSCURL-V0822-0E2-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 214,
-          "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms2/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-wget": {
-      "tag_name": "v1.25.0-vms2",
-      "name": "GNU Wget 1.25.0 for OpenVMS (vms2)",
-      "published_at": "2026-10-04T09:05:44Z",
-      "html_url": "https://github.com/issinoho/vms-wget/releases/tag/v1.25.0-vms2",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-WGET-V0125-0E2-1.PCSI",
-          "size": 3121152,
-          "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms2/ISSINOHO-I64VMS-WGET-V0125-0E2-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-WGET-V0125-0E2-1.PCSI",
-          "size": 2555904,
-          "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms2/ISSINOHO-X86VMS-WGET-V0125-0E2-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 208,
-          "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms2/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-m4": {
-      "tag_name": "v1.4.21-vms1",
-      "name": "GNU m4 1.4.21 for OpenVMS (vms1)",
-      "published_at": "2026-10-04T12:03:25Z",
-      "html_url": "https://github.com/issinoho/vms-m4/releases/tag/v1.4.21-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-M4-V0104-21E1-1.PCSI",
-          "size": 1441792,
-          "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms1/ISSINOHO-I64VMS-M4-V0104-21E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-M4-V0104-21E1-1.PCSI",
-          "size": 1409024,
-          "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms1/ISSINOHO-X86VMS-M4-V0104-21E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 206,
-          "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-bison": {
-      "tag_name": "v3.8.2-vms2",
-      "name": "GNU Bison 3.8.2 for OpenVMS (vms2)",
-      "published_at": "2026-10-04T22:46:51Z",
-      "html_url": "https://github.com/issinoho/vms-bison/releases/tag/v3.8.2-vms2",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-BISON-V0308-2E2-1.PCSI",
-          "size": 3629056,
-          "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms2/ISSINOHO-I64VMS-BISON-V0308-2E2-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-BISON-V0308-2E2-1.PCSI",
-          "size": 3252224,
-          "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms2/ISSINOHO-X86VMS-BISON-V0308-2E2-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 210,
-          "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms2/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-flex": {
-      "tag_name": "v2.6.4-vms1",
-      "name": "flex 2.6.4 for OpenVMS (vms1)",
-      "published_at": "2026-10-04T22:38:08Z",
-      "html_url": "https://github.com/issinoho/vms-flex/releases/tag/v2.6.4-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-FLEX-V0206-4E1-1.PCSI",
-          "size": 2228224,
-          "browser_download_url": "https://github.com/issinoho/vms-flex/releases/download/v2.6.4-vms1/ISSINOHO-I64VMS-FLEX-V0206-4E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-FLEX-V0206-4E1-1.PCSI",
-          "size": 1785856,
-          "browser_download_url": "https://github.com/issinoho/vms-flex/releases/download/v2.6.4-vms1/ISSINOHO-X86VMS-FLEX-V0206-4E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 208,
-          "browser_download_url": "https://github.com/issinoho/vms-flex/releases/download/v2.6.4-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-make": {
-      "tag_name": "v4.4.1-vms1",
-      "name": "GNU make 4.4.1 for OpenVMS (vms1)",
-      "published_at": "2026-10-05T01:45:48Z",
-      "html_url": "https://github.com/issinoho/vms-make/releases/tag/v4.4.1-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-MAKE-V0404-1E1-1.PCSI",
-          "size": 1523712,
-          "browser_download_url": "https://github.com/issinoho/vms-make/releases/download/v4.4.1-vms1/ISSINOHO-I64VMS-MAKE-V0404-1E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-MAKE-V0404-1E1-1.PCSI",
-          "size": 1343488,
-          "browser_download_url": "https://github.com/issinoho/vms-make/releases/download/v4.4.1-vms1/ISSINOHO-X86VMS-MAKE-V0404-1E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 208,
-          "browser_download_url": "https://github.com/issinoho/vms-make/releases/download/v4.4.1-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-diffutils": {
-      "tag_name": "v3.12-vms1",
-      "name": "GNU diffutils 3.12 for OpenVMS (vms1)",
-      "published_at": "2026-10-05T09:34:06Z",
-      "html_url": "https://github.com/issinoho/vms-diffutils/releases/tag/v3.12-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-DIFFUTILS-V0312-0E1-1.PCSI",
-          "size": 1622016,
-          "browser_download_url": "https://github.com/issinoho/vms-diffutils/releases/download/v3.12-vms1/ISSINOHO-I64VMS-DIFFUTILS-V0312-0E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-DIFFUTILS-V0312-0E1-1.PCSI",
-          "size": 1875968,
-          "browser_download_url": "https://github.com/issinoho/vms-diffutils/releases/download/v3.12-vms1/ISSINOHO-X86VMS-DIFFUTILS-V0312-0E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 218,
-          "browser_download_url": "https://github.com/issinoho/vms-diffutils/releases/download/v3.12-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-patch": {
-      "tag_name": "v2.8-vms1",
-      "name": "GNU patch 2.8 for OpenVMS (vms1)",
-      "published_at": "2026-10-05T09:34:12Z",
-      "html_url": "https://github.com/issinoho/vms-patch/releases/tag/v2.8-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-PATCH-V0208-0E1-1.PCSI",
-          "size": 753664,
-          "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8-vms1/ISSINOHO-I64VMS-PATCH-V0208-0E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-PATCH-V0208-0E1-1.PCSI",
-          "size": 819200,
-          "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8-vms1/ISSINOHO-X86VMS-PATCH-V0208-0E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 210,
-          "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-gzip": {
-      "tag_name": "v1.15-vms1",
-      "name": "GNU gzip 1.15 for OpenVMS (vms1)",
-      "published_at": "2026-10-08T20:29:11Z",
-      "html_url": "https://github.com/issinoho/vms-gzip/releases/tag/v1.15-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-GZIP-V0115-0E1-1.PCSI",
-          "size": 417792,
-          "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms1/ISSINOHO-I64VMS-GZIP-V0115-0E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-GZIP-V0115-0E1-1.PCSI",
-          "size": 401408,
-          "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms1/ISSINOHO-X86VMS-GZIP-V0115-0E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 208,
-          "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-tar": {
-      "tag_name": "v1.35-vms1",
-      "name": "GNU tar 1.35 for OpenVMS (vms1)",
-      "published_at": "2026-10-09T15:37:44Z",
-      "html_url": "https://github.com/issinoho/vms-tar/releases/tag/v1.35-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-TAR-V0135-0E1-1.PCSI",
-          "size": 2048000,
-          "browser_download_url": "https://github.com/issinoho/vms-tar/releases/download/v1.35-vms1/ISSINOHO-I64VMS-TAR-V0135-0E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-TAR-V0135-0E1-1.PCSI",
-          "size": 1884160,
-          "browser_download_url": "https://github.com/issinoho/vms-tar/releases/download/v1.35-vms1/ISSINOHO-X86VMS-TAR-V0135-0E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 206,
-          "browser_download_url": "https://github.com/issinoho/vms-tar/releases/download/v1.35-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-findutils": {
-      "tag_name": "v4.11.0-vms2",
-      "name": "GNU findutils 4.11.0 for OpenVMS (vms2)",
-      "published_at": "2026-10-10T13:38:20Z",
-      "html_url": "https://github.com/issinoho/vms-findutils/releases/tag/v4.11.0-vms2",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-FINDUTILS-V0411-0E2-1.PCSI",
-          "size": 2981888,
-          "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms2/ISSINOHO-I64VMS-FINDUTILS-V0411-0E2-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-FINDUTILS-V0411-0E2-1.PCSI",
-          "size": 3334144,
-          "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms2/ISSINOHO-X86VMS-FINDUTILS-V0411-0E2-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 218,
-          "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms2/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-less": {
-      "tag_name": "v710-vms1",
-      "name": "GNU less 710 for OpenVMS (vms1)",
-      "published_at": "2026-10-10T10:37:32Z",
-      "html_url": "https://github.com/issinoho/vms-less/releases/tag/v710-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-LESS-V0710-0E1-1.PCSI",
-          "size": 1220608,
-          "browser_download_url": "https://github.com/issinoho/vms-less/releases/download/v710-vms1/ISSINOHO-I64VMS-LESS-V0710-0E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-LESS-V0710-0E1-1.PCSI",
-          "size": 950272,
-          "browser_download_url": "https://github.com/issinoho/vms-less/releases/download/v710-vms1/ISSINOHO-X86VMS-LESS-V0710-0E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 208,
-          "browser_download_url": "https://github.com/issinoho/vms-less/releases/download/v710-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-fastfetch": {
-      "tag_name": "v0.2.1",
-      "name": "vms-fastfetch 0.2.1 for OpenVMS",
-      "published_at": "2026-10-09T08:55:15Z",
-      "html_url": "https://github.com/issinoho/vms-fastfetch/releases/tag/v0.2.1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-FASTFETCH-V0002-1-1.PCSI",
-          "size": 802816,
-          "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.1/ISSINOHO-I64VMS-FASTFETCH-V0002-1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-FASTFETCH-V0002-1-1.PCSI",
-          "size": 450560,
-          "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.1/ISSINOHO-X86VMS-FASTFETCH-V0002-1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 214,
-          "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-mariadb": {
-      "tag_name": "v11.4.13-vms3",
-      "name": "MariaDB 11.4.13 for OpenVMS (vms3, preview)",
-      "published_at": "2026-10-09T14:54:45Z",
-      "html_url": "https://github.com/issinoho/vms-mariadb/releases/tag/v11.4.13-vms3",
-      "assets": [
-        {
-          "name": "ISSINOHO-X86VMS-VMSMARIADB-V1104-13E3-1.PCSI",
-          "size": 209813504,
-          "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.13-vms3/ISSINOHO-X86VMS-VMSMARIADB-V1104-13E3-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 111,
-          "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.13-vms3/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-lighttpd": {
-      "tag_name": "v1.4.85-vms3",
-      "name": "lighttpd 1.4.85 for OpenVMS (vms3)",
-      "published_at": "2026-10-18T11:05:53Z",
-      "html_url": "https://github.com/issinoho/vms-lighttpd/releases/tag/v1.4.85-vms3",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-LIGHTTPD-V0104-85E3-1.PCSI",
-          "size": 2449408,
-          "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms3/ISSINOHO-I64VMS-LIGHTTPD-V0104-85E3-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-LIGHTTPD-V0104-85E3-1.PCSI",
-          "size": 1581056,
-          "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms3/ISSINOHO-X86VMS-LIGHTTPD-V0104-85E3-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 218,
-          "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms3/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-php": {
-      "tag_name": "v8.5.12-vms2",
-      "name": "PHP 8.5.12 for OpenVMS (vms2): SQLite and PDO",
-      "published_at": "2026-10-23T10:37:01Z",
-      "html_url": "https://github.com/issinoho/vms-php/releases/tag/v8.5.12-vms2",
-      "assets": [
-        {
-          "name": "ISSINOHO-X86VMS-VMSPHP-V0805-12E2-1.PCSI",
-          "size": 48791552,
-          "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.12-vms2/ISSINOHO-X86VMS-VMSPHP-V0805-12E2-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 107,
-          "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.12-vms2/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-steward": {
-      "tag_name": "v0.16.0",
-      "name": "Steward 0.16.0 for OpenVMS x86-64 and IA64 (early test): licences, products, monitoring and the error log",
-      "published_at": "2026-10-23T10:42:56Z",
-      "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.16.0",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-STEWARD-T0016-0-1.PCSI",
-          "size": 1236992,
-          "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.16.0/ISSINOHO-I64VMS-STEWARD-T0016-0-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-STEWARD-T0016-0-1.PCSI",
-          "size": 811008,
-          "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.16.0/ISSINOHO-X86VMS-STEWARD-T0016-0-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 210,
-          "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.16.0/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-beszel": {
-      "tag_name": "v0.21.1-vms1",
-      "name": "beszel agent 0.21.1 for OpenVMS (vms1): x86-64 and Integrity",
-      "published_at": "2026-10-23T21:15:41Z",
-      "html_url": "https://github.com/issinoho/vms-beszel/releases/tag/v0.21.1-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-BESZEL-V0021-1E1-1.PCSI",
-          "size": 450560,
-          "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.1-vms1/ISSINOHO-I64VMS-BESZEL-V0021-1E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-BESZEL-V0021-1E1-1.PCSI",
-          "size": 385024,
-          "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.1-vms1/ISSINOHO-X86VMS-BESZEL-V0021-1E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 212,
-          "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.1-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-pcre2": {
-      "tag_name": "v10.49-vms1",
-      "name": "PCRE2 10.49 for OpenVMS (vms1)",
-      "published_at": "2026-10-03T14:00:22Z",
-      "html_url": "https://github.com/issinoho/vms-pcre2/releases/tag/v10.49-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-PCRE2-V1049-1-1.PCSI",
-          "size": 3956736,
-          "browser_download_url": "https://github.com/issinoho/vms-pcre2/releases/download/v10.49-vms1/ISSINOHO-I64VMS-PCRE2-V1049-1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-PCRE2-V1049-1-1.PCSI",
-          "size": 2891776,
-          "browser_download_url": "https://github.com/issinoho/vms-pcre2/releases/download/v10.49-vms1/ISSINOHO-X86VMS-PCRE2-V1049-1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 206,
-          "browser_download_url": "https://github.com/issinoho/vms-pcre2/releases/download/v10.49-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-zlib": {
-      "tag_name": "v1.3.2-vms1",
-      "name": "zlib 1.3.2 for OpenVMS (vms1)",
-      "published_at": "2026-10-03T22:27:54Z",
-      "html_url": "https://github.com/issinoho/vms-zlib/releases/tag/v1.3.2-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-ZLIB-V0103-2E1-1.PCSI",
-          "size": 1007616,
-          "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.3.2-vms1/ISSINOHO-I64VMS-ZLIB-V0103-2E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-ZLIB-V0103-2E1-1.PCSI",
-          "size": 843776,
-          "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.3.2-vms1/ISSINOHO-X86VMS-ZLIB-V0103-2E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 208,
-          "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.3.2-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-libxml2": {
-      "tag_name": "v2.15.4-vms1",
-      "name": "libxml2 2.15.4 for OpenVMS (vms1)",
-      "published_at": "2026-10-09T07:12:52Z",
-      "html_url": "https://github.com/issinoho/vms-libxml2/releases/tag/v2.15.4-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-X86VMS-LIBXML2-V0215-4E1-1.PCSI",
-          "size": 5382144,
-          "browser_download_url": "https://github.com/issinoho/vms-libxml2/releases/download/v2.15.4-vms1/ISSINOHO-X86VMS-LIBXML2-V0215-4E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 107,
-          "browser_download_url": "https://github.com/issinoho/vms-libxml2/releases/download/v2.15.4-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-sqlite": {
-      "tag_name": "v3.54.1-vms1",
-      "name": "SQLite 3.54.1 for OpenVMS (vms1)",
-      "published_at": "2026-10-23T11:07:07Z",
-      "html_url": "https://github.com/issinoho/vms-sqlite/releases/tag/v3.54.1-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-X86VMS-VMSSQLITE-V0354-1E1-1.PCSI",
-          "size": 7692288,
-          "browser_download_url": "https://github.com/issinoho/vms-sqlite/releases/download/v3.54.1-vms1/ISSINOHO-X86VMS-VMSSQLITE-V0354-1E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 109,
-          "browser_download_url": "https://github.com/issinoho/vms-sqlite/releases/download/v3.54.1-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-bzip2": {
-      "tag_name": "v1.0.8-vms1",
-      "name": "bzip2 1.0.8 for OpenVMS (vms1)",
-      "published_at": "2026-10-05T12:45:01Z",
-      "html_url": "https://github.com/issinoho/vms-bzip2/releases/tag/v1.0.8-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-BZIP2-V0100-8E1-1.PCSI",
-          "size": 933888,
-          "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms1/ISSINOHO-I64VMS-BZIP2-V0100-8E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-BZIP2-V0100-8E1-1.PCSI",
-          "size": 614400,
-          "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms1/ISSINOHO-X86VMS-BZIP2-V0100-8E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 210,
-          "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-xz": {
-      "tag_name": "v5.8.4-vms1",
-      "name": "XZ Utils 5.8.4 for OpenVMS (vms1)",
-      "published_at": "2026-10-05T12:45:14Z",
-      "html_url": "https://github.com/issinoho/vms-xz/releases/tag/v5.8.4-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-XZ-V0508-4E1-1.PCSI",
-          "size": 2400256,
-          "browser_download_url": "https://github.com/issinoho/vms-xz/releases/download/v5.8.4-vms1/ISSINOHO-I64VMS-XZ-V0508-4E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-XZ-V0508-4E1-1.PCSI",
-          "size": 2588672,
-          "browser_download_url": "https://github.com/issinoho/vms-xz/releases/download/v5.8.4-vms1/ISSINOHO-X86VMS-XZ-V0508-4E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 204,
-          "browser_download_url": "https://github.com/issinoho/vms-xz/releases/download/v5.8.4-vms1/SHA256SUMS"
-        }
-      ]
-    },
-    "vms-zstd": {
-      "tag_name": "v1.5.7-vms1",
-      "name": "Zstandard 1.5.7 for OpenVMS (vms1)",
-      "published_at": "2026-10-05T12:45:23Z",
-      "html_url": "https://github.com/issinoho/vms-zstd/releases/tag/v1.5.7-vms1",
-      "assets": [
-        {
-          "name": "ISSINOHO-I64VMS-ZSTD-V0105-7E1-1.PCSI",
-          "size": 4726784,
-          "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.5.7-vms1/ISSINOHO-I64VMS-ZSTD-V0105-7E1-1.PCSI"
-        },
-        {
-          "name": "ISSINOHO-X86VMS-ZSTD-V0105-7E1-1.PCSI",
-          "size": 2908160,
-          "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.5.7-vms1/ISSINOHO-X86VMS-ZSTD-V0105-7E1-1.PCSI"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 208,
-          "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.5.7-vms1/SHA256SUMS"
-        }
-      ]
-    }
+    "vms-grep": [
+      {
+        "tag_name": "v3.12-vms4",
+        "name": "GNU grep 3.12 for OpenVMS (vms4): Alpha",
+        "published_at": "2026-11-14T23:39:17Z",
+        "html_url": "https://github.com/issinoho/vms-grep/releases/tag/v3.12-vms4",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-GREP-V0312-4-1.PCSI",
+            "size": 1204224,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms4/ISSINOHO-AXPVMS-GREP-V0312-4-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 102,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms4/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v3.12-vms3",
+        "name": "GNU grep 3.12 for OpenVMS (vms3)",
+        "published_at": "2026-10-03T13:53:05Z",
+        "html_url": "https://github.com/issinoho/vms-grep/releases/tag/v3.12-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-GREP-V0312-3-1.PCSI",
+            "size": 1671168,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms3/ISSINOHO-I64VMS-GREP-V0312-3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-GREP-V0312-3-1.PCSI",
+            "size": 1368064,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms3/ISSINOHO-X86VMS-GREP-V0312-3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v3.12-vms2",
+        "name": "GNU grep 3.12 for OpenVMS (vms2)",
+        "published_at": "2026-10-03T09:19:55Z",
+        "html_url": "https://github.com/issinoho/vms-grep/releases/tag/v3.12-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-GREP-V0312-2-1.PCSI",
+            "size": 942080,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms2/ISSINOHO-I64VMS-GREP-V0312-2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-GREP-V0312-2-1.PCSI",
+            "size": 884736,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms2/ISSINOHO-X86VMS-GREP-V0312-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v3.12-vms1",
+        "name": "GNU grep 3.12 for OpenVMS (vms1)",
+        "published_at": "2026-10-03T09:03:05Z",
+        "html_url": "https://github.com/issinoho/vms-grep/releases/tag/v3.12-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-GREP-V0312-1-1.PCSI",
+            "size": 942080,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms1/ISSINOHO-I64VMS-GREP-V0312-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-GREP-V0312-1-1.PCSI",
+            "size": 884736,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms1/ISSINOHO-X86VMS-GREP-V0312-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-grep/releases/download/v3.12-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-sed": [
+      {
+        "tag_name": "v4.10-vms2",
+        "name": "GNU sed 4.10 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-15T00:23:32Z",
+        "html_url": "https://github.com/issinoho/vms-sed/releases/tag/v4.10-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-SED-V0410-2-1.PCSI",
+            "size": 516096,
+            "browser_download_url": "https://github.com/issinoho/vms-sed/releases/download/v4.10-vms2/ISSINOHO-AXPVMS-SED-V0410-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 101,
+            "browser_download_url": "https://github.com/issinoho/vms-sed/releases/download/v4.10-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v4.10-vms1",
+        "name": "GNU sed 4.10 for OpenVMS (vms1)",
+        "published_at": "2026-10-03T18:51:39Z",
+        "html_url": "https://github.com/issinoho/vms-sed/releases/tag/v4.10-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-SED-V0410-1-1.PCSI",
+            "size": 745472,
+            "browser_download_url": "https://github.com/issinoho/vms-sed/releases/download/v4.10-vms1/ISSINOHO-I64VMS-SED-V0410-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-SED-V0410-1-1.PCSI",
+            "size": 671744,
+            "browser_download_url": "https://github.com/issinoho/vms-sed/releases/download/v4.10-vms1/ISSINOHO-X86VMS-SED-V0410-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 202,
+            "browser_download_url": "https://github.com/issinoho/vms-sed/releases/download/v4.10-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-awk": [
+      {
+        "tag_name": "v5.4.2-vms1",
+        "name": "gawk 5.4.2 for OpenVMS (5.4.2-vms1)",
+        "published_at": "2026-11-27T12:10:25Z",
+        "html_url": "https://github.com/issinoho/vms-awk/releases/tag/v5.4.2-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-GAWK-V0504-2E1-1.PCSI",
+            "size": 2048000,
+            "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.2-vms1/ISSINOHO-AXPVMS-GAWK-V0504-2E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-GAWK-V0504-2E1-1.PCSI",
+            "size": 3407872,
+            "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.2-vms1/ISSINOHO-I64VMS-GAWK-V0504-2E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-GAWK-V0504-2E1-1.PCSI",
+            "size": 2064384,
+            "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.2-vms1/ISSINOHO-X86VMS-GAWK-V0504-2E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 312,
+            "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.2-vms1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v5.4.1-vms2",
+        "name": "GNU awk 5.4.1 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-15T11:14:36Z",
+        "html_url": "https://github.com/issinoho/vms-awk/releases/tag/v5.4.1-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-GAWK-V0504-1E2-1.PCSI",
+            "size": 2039808,
+            "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.1-vms2/ISSINOHO-AXPVMS-GAWK-V0504-1E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 104,
+            "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.1-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v5.4.1-vms1",
+        "name": "GNU awk (gawk) 5.4.1 for OpenVMS (vms1)",
+        "published_at": "2026-10-03T20:32:24Z",
+        "html_url": "https://github.com/issinoho/vms-awk/releases/tag/v5.4.1-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-GAWK-V0504-1E1-1.PCSI",
+            "size": 3325952,
+            "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.1-vms1/ISSINOHO-I64VMS-GAWK-V0504-1E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-GAWK-V0504-1E1-1.PCSI",
+            "size": 2048000,
+            "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.1-vms1/ISSINOHO-X86VMS-GAWK-V0504-1E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-awk/releases/download/v5.4.1-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-curl": [
+      {
+        "tag_name": "v8.23.0-vms3",
+        "name": "curl 8.23.0 for OpenVMS (8.23.0-vms3)",
+        "published_at": "2026-12-08T10:20:16Z",
+        "html_url": "https://github.com/issinoho/vms-curl/releases/tag/v8.23.0-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VMSCURL-V0823-0E3-1.PCSI",
+            "size": 1859584,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.23.0-vms3/ISSINOHO-AXPVMS-VMSCURL-V0823-0E3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VMSCURL-V0823-0E3-1.PCSI",
+            "size": 3751936,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.23.0-vms3/ISSINOHO-X86VMS-VMSCURL-V0823-0E3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 214,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.23.0-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v8.23.0-vms2",
+        "name": "curl 8.23.0 for OpenVMS (8.23.0-vms2, security)",
+        "published_at": "2026-11-28T23:27:51Z",
+        "html_url": "https://github.com/issinoho/vms-curl/releases/tag/v8.23.0-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VMSCURL-V0823-0E2-1.PCSI",
+            "size": 1859584,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.23.0-vms2/ISSINOHO-AXPVMS-VMSCURL-V0823-0E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VMSCURL-V0823-0E2-1.PCSI",
+            "size": 3751936,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.23.0-vms2/ISSINOHO-X86VMS-VMSCURL-V0823-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 214,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.23.0-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v8.23.0-vms1",
+        "name": "curl 8.23.0 for OpenVMS (vms1)",
+        "published_at": "2026-11-26T17:47:57Z",
+        "html_url": "https://github.com/issinoho/vms-curl/releases/tag/v8.23.0-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VMSCURL-V0823-0E1-1.PCSI",
+            "size": 1859584,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.23.0-vms1/ISSINOHO-AXPVMS-VMSCURL-V0823-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VMSCURL-V0823-0E1-1.PCSI",
+            "size": 3751936,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.23.0-vms1/ISSINOHO-X86VMS-VMSCURL-V0823-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 214,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.23.0-vms1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v8.22.0-vms3",
+        "name": "curl 8.22.0 for OpenVMS (vms3): Alpha",
+        "published_at": "2026-11-15T09:40:06Z",
+        "html_url": "https://github.com/issinoho/vms-curl/releases/tag/v8.22.0-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VMSCURL-V0822-0E3-1.PCSI",
+            "size": 1826816,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms3/ISSINOHO-AXPVMS-VMSCURL-V0822-0E3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 107,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v8.22.0-vms2",
+        "name": "curl 8.22.0 for OpenVMS (vms2)",
+        "published_at": "2026-10-05T13:30:39Z",
+        "html_url": "https://github.com/issinoho/vms-curl/releases/tag/v8.22.0-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VMSCURL-V0822-0E2-1.PCSI",
+            "size": 5259264,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms2/ISSINOHO-I64VMS-VMSCURL-V0822-0E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VMSCURL-V0822-0E2-1.PCSI",
+            "size": 3702784,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms2/ISSINOHO-X86VMS-VMSCURL-V0822-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 214,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v8.22.0-vms1",
+        "name": "curl 8.22.0 for OpenVMS (vms1)",
+        "published_at": "2026-10-03T23:53:13Z",
+        "html_url": "https://github.com/issinoho/vms-curl/releases/tag/v8.22.0-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VMSCURL-V0822-0E1-1.PCSI",
+            "size": 4636672,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms1/ISSINOHO-I64VMS-VMSCURL-V0822-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VMSCURL-V0822-0E1-1.PCSI",
+            "size": 3383296,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms1/ISSINOHO-X86VMS-VMSCURL-V0822-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 214,
+            "browser_download_url": "https://github.com/issinoho/vms-curl/releases/download/v8.22.0-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-wget": [
+      {
+        "tag_name": "v1.25.0-vms5",
+        "name": "GNU Wget 1.25.0 for OpenVMS (1.25.0-vms5, security)",
+        "published_at": "2026-11-28T23:27:46Z",
+        "html_url": "https://github.com/issinoho/vms-wget/releases/tag/v1.25.0-vms5",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-WGET-V0125-0E5-1.PCSI",
+            "size": 2342912,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms5/ISSINOHO-AXPVMS-WGET-V0125-0E5-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-WGET-V0125-0E5-1.PCSI",
+            "size": 2572288,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms5/ISSINOHO-X86VMS-WGET-V0125-0E5-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms5/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.25.0-vms4",
+        "name": "GNU Wget 1.25.0 for OpenVMS (vms4)",
+        "published_at": "2026-11-26T18:30:07Z",
+        "html_url": "https://github.com/issinoho/vms-wget/releases/tag/v1.25.0-vms4",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-WGET-V0125-0E4-1.PCSI",
+            "size": 2342912,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms4/ISSINOHO-AXPVMS-WGET-V0125-0E4-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-WGET-V0125-0E4-1.PCSI",
+            "size": 2564096,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms4/ISSINOHO-X86VMS-WGET-V0125-0E4-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms4/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.25.0-vms3",
+        "name": "GNU Wget 1.25.0 for OpenVMS (vms3): Alpha",
+        "published_at": "2026-11-15T10:45:59Z",
+        "html_url": "https://github.com/issinoho/vms-wget/releases/tag/v1.25.0-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-WGET-V0125-0E3-1.PCSI",
+            "size": 2326528,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms3/ISSINOHO-AXPVMS-WGET-V0125-0E3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 104,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.25.0-vms2",
+        "name": "GNU Wget 1.25.0 for OpenVMS (vms2)",
+        "published_at": "2026-10-04T09:05:44Z",
+        "html_url": "https://github.com/issinoho/vms-wget/releases/tag/v1.25.0-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-WGET-V0125-0E2-1.PCSI",
+            "size": 3121152,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms2/ISSINOHO-I64VMS-WGET-V0125-0E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-WGET-V0125-0E2-1.PCSI",
+            "size": 2555904,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms2/ISSINOHO-X86VMS-WGET-V0125-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.25.0-vms1",
+        "name": "GNU Wget 1.25.0 for OpenVMS (vms1)",
+        "published_at": "2026-10-04T08:22:56Z",
+        "html_url": "https://github.com/issinoho/vms-wget/releases/tag/v1.25.0-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-WGET-V0125-0E1-1.PCSI",
+            "size": 3121152,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms1/ISSINOHO-I64VMS-WGET-V0125-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-WGET-V0125-0E1-1.PCSI",
+            "size": 2547712,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms1/ISSINOHO-X86VMS-WGET-V0125-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-wget/releases/download/v1.25.0-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-m4": [
+      {
+        "tag_name": "v1.4.21-vms3",
+        "name": "GNU m4 1.4.21 for OpenVMS (vms3)",
+        "published_at": "2026-12-08T10:20:25Z",
+        "html_url": "https://github.com/issinoho/vms-m4/releases/tag/v1.4.21-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-M4-V0104-21E3-1.PCSI",
+            "size": 1122304,
+            "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms3/ISSINOHO-AXPVMS-M4-V0104-21E3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-M4-V0104-21E3-1.PCSI",
+            "size": 1409024,
+            "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms3/ISSINOHO-X86VMS-M4-V0104-21E3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 206,
+            "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.4.21-vms2",
+        "name": "GNU m4 1.4.21 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-15T12:09:53Z",
+        "html_url": "https://github.com/issinoho/vms-m4/releases/tag/v1.4.21-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-M4-V0104-21E2-1.PCSI",
+            "size": 1122304,
+            "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms2/ISSINOHO-AXPVMS-M4-V0104-21E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 103,
+            "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.4.21-vms1",
+        "name": "GNU m4 1.4.21 for OpenVMS (vms1)",
+        "published_at": "2026-10-04T12:03:25Z",
+        "html_url": "https://github.com/issinoho/vms-m4/releases/tag/v1.4.21-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-M4-V0104-21E1-1.PCSI",
+            "size": 1441792,
+            "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms1/ISSINOHO-I64VMS-M4-V0104-21E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-M4-V0104-21E1-1.PCSI",
+            "size": 1409024,
+            "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms1/ISSINOHO-X86VMS-M4-V0104-21E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 206,
+            "browser_download_url": "https://github.com/issinoho/vms-m4/releases/download/v1.4.21-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-bison": [
+      {
+        "tag_name": "v3.8.2-vms3",
+        "name": "GNU Bison 3.8.2 for OpenVMS (vms3)",
+        "published_at": "2026-12-08T10:20:21Z",
+        "html_url": "https://github.com/issinoho/vms-bison/releases/tag/v3.8.2-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-BISON-V0308-2E3-1.PCSI",
+            "size": 3252224,
+            "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms3/ISSINOHO-X86VMS-BISON-V0308-2E3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v3.8.2-vms2",
+        "name": "GNU Bison 3.8.2 for OpenVMS (vms2)",
+        "published_at": "2026-10-04T22:46:51Z",
+        "html_url": "https://github.com/issinoho/vms-bison/releases/tag/v3.8.2-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-BISON-V0308-2E2-1.PCSI",
+            "size": 3629056,
+            "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms2/ISSINOHO-I64VMS-BISON-V0308-2E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-BISON-V0308-2E2-1.PCSI",
+            "size": 3252224,
+            "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms2/ISSINOHO-X86VMS-BISON-V0308-2E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v3.8.2-vms1",
+        "name": "GNU Bison 3.8.2 for OpenVMS (vms1)",
+        "published_at": "2026-10-04T15:48:04Z",
+        "html_url": "https://github.com/issinoho/vms-bison/releases/tag/v3.8.2-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-BISON-V0308-2E1-1.PCSI",
+            "size": 3620864,
+            "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms1/ISSINOHO-I64VMS-BISON-V0308-2E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-BISON-V0308-2E1-1.PCSI",
+            "size": 3252224,
+            "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms1/ISSINOHO-X86VMS-BISON-V0308-2E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-bison/releases/download/v3.8.2-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-flex": [
+      {
+        "tag_name": "v2.6.4-vms2",
+        "name": "flex 2.6.4 for OpenVMS (vms2)",
+        "published_at": "2026-12-08T10:20:29Z",
+        "html_url": "https://github.com/issinoho/vms-flex/releases/tag/v2.6.4-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-FLEX-V0206-4E2-1.PCSI",
+            "size": 1785856,
+            "browser_download_url": "https://github.com/issinoho/vms-flex/releases/download/v2.6.4-vms2/ISSINOHO-X86VMS-FLEX-V0206-4E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 104,
+            "browser_download_url": "https://github.com/issinoho/vms-flex/releases/download/v2.6.4-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v2.6.4-vms1",
+        "name": "flex 2.6.4 for OpenVMS (vms1)",
+        "published_at": "2026-10-04T22:38:08Z",
+        "html_url": "https://github.com/issinoho/vms-flex/releases/tag/v2.6.4-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-FLEX-V0206-4E1-1.PCSI",
+            "size": 2228224,
+            "browser_download_url": "https://github.com/issinoho/vms-flex/releases/download/v2.6.4-vms1/ISSINOHO-I64VMS-FLEX-V0206-4E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-FLEX-V0206-4E1-1.PCSI",
+            "size": 1785856,
+            "browser_download_url": "https://github.com/issinoho/vms-flex/releases/download/v2.6.4-vms1/ISSINOHO-X86VMS-FLEX-V0206-4E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-flex/releases/download/v2.6.4-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-make": [
+      {
+        "tag_name": "v4.4.1-vms2",
+        "name": "GNU make 4.4.1 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-15T11:31:33Z",
+        "html_url": "https://github.com/issinoho/vms-make/releases/tag/v4.4.1-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-MAKE-V0404-1E2-1.PCSI",
+            "size": 1261568,
+            "browser_download_url": "https://github.com/issinoho/vms-make/releases/download/v4.4.1-vms2/ISSINOHO-AXPVMS-MAKE-V0404-1E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 104,
+            "browser_download_url": "https://github.com/issinoho/vms-make/releases/download/v4.4.1-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v4.4.1-vms1",
+        "name": "GNU make 4.4.1 for OpenVMS (vms1)",
+        "published_at": "2026-10-05T01:45:48Z",
+        "html_url": "https://github.com/issinoho/vms-make/releases/tag/v4.4.1-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-MAKE-V0404-1E1-1.PCSI",
+            "size": 1523712,
+            "browser_download_url": "https://github.com/issinoho/vms-make/releases/download/v4.4.1-vms1/ISSINOHO-I64VMS-MAKE-V0404-1E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-MAKE-V0404-1E1-1.PCSI",
+            "size": 1343488,
+            "browser_download_url": "https://github.com/issinoho/vms-make/releases/download/v4.4.1-vms1/ISSINOHO-X86VMS-MAKE-V0404-1E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-make/releases/download/v4.4.1-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-diffutils": [
+      {
+        "tag_name": "v3.12-vms2",
+        "name": "GNU diffutils 3.12 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-15T12:43:18Z",
+        "html_url": "https://github.com/issinoho/vms-diffutils/releases/tag/v3.12-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-DIFFUTILS-V0312-0E2-1.PCSI",
+            "size": 1155072,
+            "browser_download_url": "https://github.com/issinoho/vms-diffutils/releases/download/v3.12-vms2/ISSINOHO-AXPVMS-DIFFUTILS-V0312-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 109,
+            "browser_download_url": "https://github.com/issinoho/vms-diffutils/releases/download/v3.12-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v3.12-vms1",
+        "name": "GNU diffutils 3.12 for OpenVMS (vms1)",
+        "published_at": "2026-10-05T09:34:06Z",
+        "html_url": "https://github.com/issinoho/vms-diffutils/releases/tag/v3.12-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-DIFFUTILS-V0312-0E1-1.PCSI",
+            "size": 1622016,
+            "browser_download_url": "https://github.com/issinoho/vms-diffutils/releases/download/v3.12-vms1/ISSINOHO-I64VMS-DIFFUTILS-V0312-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-DIFFUTILS-V0312-0E1-1.PCSI",
+            "size": 1875968,
+            "browser_download_url": "https://github.com/issinoho/vms-diffutils/releases/download/v3.12-vms1/ISSINOHO-X86VMS-DIFFUTILS-V0312-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 218,
+            "browser_download_url": "https://github.com/issinoho/vms-diffutils/releases/download/v3.12-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-patch": [
+      {
+        "tag_name": "v2.8.1-vms1",
+        "name": "GNU patch 2.8.1 for OpenVMS (2.8.1-vms1, security)",
+        "published_at": "2026-11-28T22:12:35Z",
+        "html_url": "https://github.com/issinoho/vms-patch/releases/tag/v2.8.1-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-PATCH-V0208-1E1-1.PCSI",
+            "size": 581632,
+            "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8.1-vms1/ISSINOHO-AXPVMS-PATCH-V0208-1E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-PATCH-V0208-1E1-1.PCSI",
+            "size": 835584,
+            "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8.1-vms1/ISSINOHO-X86VMS-PATCH-V0208-1E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8.1-vms1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v2.8-vms2",
+        "name": "GNU patch 2.8 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-15T13:10:53Z",
+        "html_url": "https://github.com/issinoho/vms-patch/releases/tag/v2.8-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-PATCH-V0208-0E2-1.PCSI",
+            "size": 565248,
+            "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8-vms2/ISSINOHO-AXPVMS-PATCH-V0208-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v2.8-vms1",
+        "name": "GNU patch 2.8 for OpenVMS (vms1)",
+        "published_at": "2026-10-05T09:34:12Z",
+        "html_url": "https://github.com/issinoho/vms-patch/releases/tag/v2.8-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-PATCH-V0208-0E1-1.PCSI",
+            "size": 753664,
+            "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8-vms1/ISSINOHO-I64VMS-PATCH-V0208-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-PATCH-V0208-0E1-1.PCSI",
+            "size": 819200,
+            "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8-vms1/ISSINOHO-X86VMS-PATCH-V0208-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-patch/releases/download/v2.8-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-gzip": [
+      {
+        "tag_name": "v1.15-vms3",
+        "name": "GNU gzip 1.15 for OpenVMS (1.15-vms3, security)",
+        "published_at": "2026-11-28T23:27:41Z",
+        "html_url": "https://github.com/issinoho/vms-gzip/releases/tag/v1.15-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-GZIP-V0115-0E3-1.PCSI",
+            "size": 327680,
+            "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms3/ISSINOHO-AXPVMS-GZIP-V0115-0E3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-GZIP-V0115-0E3-1.PCSI",
+            "size": 417792,
+            "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms3/ISSINOHO-I64VMS-GZIP-V0115-0E3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-GZIP-V0115-0E3-1.PCSI",
+            "size": 401408,
+            "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms3/ISSINOHO-X86VMS-GZIP-V0115-0E3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 312,
+            "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.15-vms2",
+        "name": "GNU gzip 1.15 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-15T17:23:25Z",
+        "html_url": "https://github.com/issinoho/vms-gzip/releases/tag/v1.15-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-GZIP-V0115-0E2-1.PCSI",
+            "size": 327680,
+            "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms2/ISSINOHO-AXPVMS-GZIP-V0115-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 104,
+            "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.15-vms1",
+        "name": "GNU gzip 1.15 for OpenVMS (vms1)",
+        "published_at": "2026-10-08T20:29:11Z",
+        "html_url": "https://github.com/issinoho/vms-gzip/releases/tag/v1.15-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-GZIP-V0115-0E1-1.PCSI",
+            "size": 417792,
+            "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms1/ISSINOHO-I64VMS-GZIP-V0115-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-GZIP-V0115-0E1-1.PCSI",
+            "size": 401408,
+            "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms1/ISSINOHO-X86VMS-GZIP-V0115-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-gzip/releases/download/v1.15-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-tar": [
+      {
+        "tag_name": "v1.35-vms2",
+        "name": "GNU tar 1.35 for OpenVMS (1.35-vms2, security)",
+        "published_at": "2026-11-28T23:27:36Z",
+        "html_url": "https://github.com/issinoho/vms-tar/releases/tag/v1.35-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-TAR-V0135-0E2-1.PCSI",
+            "size": 2048000,
+            "browser_download_url": "https://github.com/issinoho/vms-tar/releases/download/v1.35-vms2/ISSINOHO-I64VMS-TAR-V0135-0E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-TAR-V0135-0E2-1.PCSI",
+            "size": 1884160,
+            "browser_download_url": "https://github.com/issinoho/vms-tar/releases/download/v1.35-vms2/ISSINOHO-X86VMS-TAR-V0135-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 206,
+            "browser_download_url": "https://github.com/issinoho/vms-tar/releases/download/v1.35-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.35-vms1",
+        "name": "GNU tar 1.35 for OpenVMS (vms1)",
+        "published_at": "2026-10-09T15:37:44Z",
+        "html_url": "https://github.com/issinoho/vms-tar/releases/tag/v1.35-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-TAR-V0135-0E1-1.PCSI",
+            "size": 2048000,
+            "browser_download_url": "https://github.com/issinoho/vms-tar/releases/download/v1.35-vms1/ISSINOHO-I64VMS-TAR-V0135-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-TAR-V0135-0E1-1.PCSI",
+            "size": 1884160,
+            "browser_download_url": "https://github.com/issinoho/vms-tar/releases/download/v1.35-vms1/ISSINOHO-X86VMS-TAR-V0135-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 206,
+            "browser_download_url": "https://github.com/issinoho/vms-tar/releases/download/v1.35-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-findutils": [
+      {
+        "tag_name": "v4.11.0-vms3",
+        "name": "GNU findutils 4.11.0 for OpenVMS (vms3)",
+        "published_at": "2026-11-15T18:15:25Z",
+        "html_url": "https://github.com/issinoho/vms-findutils/releases/tag/v4.11.0-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-FINDUTILS-V0411-0E3-1.PCSI",
+            "size": 2129920,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms3/ISSINOHO-AXPVMS-FINDUTILS-V0411-0E3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-FINDUTILS-V0411-0E3-1.PCSI",
+            "size": 2981888,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms3/ISSINOHO-I64VMS-FINDUTILS-V0411-0E3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-FINDUTILS-V0411-0E3-1.PCSI",
+            "size": 3334144,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms3/ISSINOHO-X86VMS-FINDUTILS-V0411-0E3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 327,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v4.11.0-vms2",
+        "name": "GNU findutils 4.11.0 for OpenVMS (vms2)",
+        "published_at": "2026-10-10T13:38:20Z",
+        "html_url": "https://github.com/issinoho/vms-findutils/releases/tag/v4.11.0-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-FINDUTILS-V0411-0E2-1.PCSI",
+            "size": 2981888,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms2/ISSINOHO-I64VMS-FINDUTILS-V0411-0E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-FINDUTILS-V0411-0E2-1.PCSI",
+            "size": 3334144,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms2/ISSINOHO-X86VMS-FINDUTILS-V0411-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 218,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v4.11.0-vms1",
+        "name": "GNU findutils 4.11.0 for OpenVMS (vms1)",
+        "published_at": "2026-10-09T20:53:51Z",
+        "html_url": "https://github.com/issinoho/vms-findutils/releases/tag/v4.11.0-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-FINDUTILS-V0411-0E1-1.PCSI",
+            "size": 1884160,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms1/ISSINOHO-I64VMS-FINDUTILS-V0411-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-FINDUTILS-V0411-0E1-1.PCSI",
+            "size": 2048000,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms1/ISSINOHO-X86VMS-FINDUTILS-V0411-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 218,
+            "browser_download_url": "https://github.com/issinoho/vms-findutils/releases/download/v4.11.0-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-less": [
+      {
+        "tag_name": "v710-vms1",
+        "name": "GNU less 710 for OpenVMS (vms1)",
+        "published_at": "2026-10-10T10:37:32Z",
+        "html_url": "https://github.com/issinoho/vms-less/releases/tag/v710-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-LESS-V0710-0E1-1.PCSI",
+            "size": 1220608,
+            "browser_download_url": "https://github.com/issinoho/vms-less/releases/download/v710-vms1/ISSINOHO-I64VMS-LESS-V0710-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-LESS-V0710-0E1-1.PCSI",
+            "size": 950272,
+            "browser_download_url": "https://github.com/issinoho/vms-less/releases/download/v710-vms1/ISSINOHO-X86VMS-LESS-V0710-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-less/releases/download/v710-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-vim": [
+      {
+        "tag_name": "v9.2.1240-vms2",
+        "name": "Vim 9.2.1240 for OpenVMS (vms2)",
+        "published_at": "2026-10-27T08:07:49Z",
+        "html_url": "https://github.com/issinoho/vms-vim/releases/tag/v9.2.1240-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VIM-V0902-1240E2-1.PCSI",
+            "size": 52166656,
+            "browser_download_url": "https://github.com/issinoho/vms-vim/releases/download/v9.2.1240-vms2/ISSINOHO-I64VMS-VIM-V0902-1240E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VIM-V0902-1240E2-1.PCSI",
+            "size": 49160192,
+            "browser_download_url": "https://github.com/issinoho/vms-vim/releases/download/v9.2.1240-vms2/ISSINOHO-X86VMS-VIM-V0902-1240E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 212,
+            "browser_download_url": "https://github.com/issinoho/vms-vim/releases/download/v9.2.1240-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v9.2.1240-vms1",
+        "name": "Vim 9.2.1240 for OpenVMS (vms1)",
+        "published_at": "2026-10-26T19:58:56Z",
+        "html_url": "https://github.com/issinoho/vms-vim/releases/tag/v9.2.1240-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VIM-V0902-1240E1-1.PCSI",
+            "size": 52166656,
+            "browser_download_url": "https://github.com/issinoho/vms-vim/releases/download/v9.2.1240-vms1/ISSINOHO-I64VMS-VIM-V0902-1240E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VIM-V0902-1240E1-1.PCSI",
+            "size": 49160192,
+            "browser_download_url": "https://github.com/issinoho/vms-vim/releases/download/v9.2.1240-vms1/ISSINOHO-X86VMS-VIM-V0902-1240E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 212,
+            "browser_download_url": "https://github.com/issinoho/vms-vim/releases/download/v9.2.1240-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-fastfetch": [
+      {
+        "tag_name": "v0.2.2",
+        "name": "vms-fastfetch 0.2.2 for OpenVMS",
+        "published_at": "2026-11-28T20:16:56Z",
+        "html_url": "https://github.com/issinoho/vms-fastfetch/releases/tag/v0.2.2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-FASTFETCH-V0002-2-1.PCSI",
+            "size": 450560,
+            "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.2/ISSINOHO-X86VMS-FASTFETCH-V0002-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 107,
+            "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.2.1",
+        "name": "vms-fastfetch 0.2.1 for OpenVMS",
+        "published_at": "2026-10-09T08:55:15Z",
+        "html_url": "https://github.com/issinoho/vms-fastfetch/releases/tag/v0.2.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-FASTFETCH-V0002-1-1.PCSI",
+            "size": 802816,
+            "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.1/ISSINOHO-I64VMS-FASTFETCH-V0002-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-FASTFETCH-V0002-1-1.PCSI",
+            "size": 450560,
+            "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.1/ISSINOHO-X86VMS-FASTFETCH-V0002-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 214,
+            "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.2.0",
+        "name": "vms-fastfetch 0.2.0 for OpenVMS",
+        "published_at": "2026-10-09T08:13:12Z",
+        "html_url": "https://github.com/issinoho/vms-fastfetch/releases/tag/v0.2.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-FASTFETCH-V0002-0-1.PCSI",
+            "size": 802816,
+            "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.0/ISSINOHO-I64VMS-FASTFETCH-V0002-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-FASTFETCH-V0002-0-1.PCSI",
+            "size": 450560,
+            "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.0/ISSINOHO-X86VMS-FASTFETCH-V0002-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 214,
+            "browser_download_url": "https://github.com/issinoho/vms-fastfetch/releases/download/v0.2.0/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-histsh": [
+      {
+        "tag_name": "v0.2.1",
+        "name": "vms-histsh 0.2.1 for OpenVMS",
+        "published_at": "2026-11-01T23:32:24Z",
+        "html_url": "https://github.com/issinoho/vms-histsh/releases/tag/v0.2.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-HISTSH-T0002-1-1.PCSI",
+            "size": 98304,
+            "browser_download_url": "https://github.com/issinoho/vms-histsh/releases/download/v0.2.1/ISSINOHO-I64VMS-HISTSH-T0002-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-HISTSH-T0002-1-1.PCSI",
+            "size": 73728,
+            "browser_download_url": "https://github.com/issinoho/vms-histsh/releases/download/v0.2.1/ISSINOHO-X86VMS-HISTSH-T0002-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-histsh/releases/download/v0.2.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.2.0",
+        "name": "vms-histsh 0.2.0 for OpenVMS",
+        "published_at": "2026-10-24T15:16:33Z",
+        "html_url": "https://github.com/issinoho/vms-histsh/releases/tag/v0.2.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-HISTSH-T0002-0-1.PCSI",
+            "size": 98304,
+            "browser_download_url": "https://github.com/issinoho/vms-histsh/releases/download/v0.2.0/ISSINOHO-I64VMS-HISTSH-T0002-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-HISTSH-T0002-0-1.PCSI",
+            "size": 65536,
+            "browser_download_url": "https://github.com/issinoho/vms-histsh/releases/download/v0.2.0/ISSINOHO-X86VMS-HISTSH-T0002-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-histsh/releases/download/v0.2.0/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.0",
+        "name": "vms-histsh 0.1.0 for OpenVMS",
+        "published_at": "2026-10-24T14:09:20Z",
+        "html_url": "https://github.com/issinoho/vms-histsh/releases/tag/v0.1.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-HISTSH-T0001-0-1.PCSI",
+            "size": 57344,
+            "browser_download_url": "https://github.com/issinoho/vms-histsh/releases/download/v0.1.0/ISSINOHO-I64VMS-HISTSH-T0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-HISTSH-T0001-0-1.PCSI",
+            "size": 49152,
+            "browser_download_url": "https://github.com/issinoho/vms-histsh/releases/download/v0.1.0/ISSINOHO-X86VMS-HISTSH-T0001-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-histsh/releases/download/v0.1.0/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-vlmf": [
+      {
+        "tag_name": "v0.1.2",
+        "name": "vms-vlmf 0.1.2 for OpenVMS",
+        "published_at": "2026-10-24T17:13:20Z",
+        "html_url": "https://github.com/issinoho/vms-vlmf/releases/tag/v0.1.2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VLMF-T0001-2-1.PCSI",
+            "size": 221184,
+            "browser_download_url": "https://github.com/issinoho/vms-vlmf/releases/download/v0.1.2/ISSINOHO-I64VMS-VLMF-T0001-2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VLMF-T0001-2-1.PCSI",
+            "size": 155648,
+            "browser_download_url": "https://github.com/issinoho/vms-vlmf/releases/download/v0.1.2/ISSINOHO-X86VMS-VLMF-T0001-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-vlmf/releases/download/v0.1.2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.1",
+        "name": "vms-vlmf 0.1.1 for OpenVMS",
+        "published_at": "2026-10-24T17:01:27Z",
+        "html_url": "https://github.com/issinoho/vms-vlmf/releases/tag/v0.1.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VLMF-T0001-1-1.PCSI",
+            "size": 221184,
+            "browser_download_url": "https://github.com/issinoho/vms-vlmf/releases/download/v0.1.1/ISSINOHO-I64VMS-VLMF-T0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VLMF-T0001-1-1.PCSI",
+            "size": 155648,
+            "browser_download_url": "https://github.com/issinoho/vms-vlmf/releases/download/v0.1.1/ISSINOHO-X86VMS-VLMF-T0001-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-vlmf/releases/download/v0.1.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.0",
+        "name": "vms-vlmf 0.1.0 for OpenVMS",
+        "published_at": "2026-10-24T16:43:54Z",
+        "html_url": "https://github.com/issinoho/vms-vlmf/releases/tag/v0.1.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VLMF-T0001-0-1.PCSI",
+            "size": 212992,
+            "browser_download_url": "https://github.com/issinoho/vms-vlmf/releases/download/v0.1.0/ISSINOHO-I64VMS-VLMF-T0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VLMF-T0001-0-1.PCSI",
+            "size": 155648,
+            "browser_download_url": "https://github.com/issinoho/vms-vlmf/releases/download/v0.1.0/ISSINOHO-X86VMS-VLMF-T0001-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-vlmf/releases/download/v0.1.0/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-vtree": [
+      {
+        "tag_name": "v0.1.1",
+        "name": "vms-vtree 0.1.1 for OpenVMS",
+        "published_at": "2026-10-24T18:29:59Z",
+        "html_url": "https://github.com/issinoho/vms-vtree/releases/tag/v0.1.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VTREE-T0001-1-1.PCSI",
+            "size": 385024,
+            "browser_download_url": "https://github.com/issinoho/vms-vtree/releases/download/v0.1.1/ISSINOHO-I64VMS-VTREE-T0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VTREE-T0001-1-1.PCSI",
+            "size": 262144,
+            "browser_download_url": "https://github.com/issinoho/vms-vtree/releases/download/v0.1.1/ISSINOHO-X86VMS-VTREE-T0001-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 206,
+            "browser_download_url": "https://github.com/issinoho/vms-vtree/releases/download/v0.1.1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-vupdate": [
+      {
+        "tag_name": "v0.4.1",
+        "name": "vms-vupdate 0.4.1 for OpenVMS",
+        "published_at": "2026-12-07T22:45:04Z",
+        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.4.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VUPDATE-T0004-1-1.PCSI",
+            "size": 2637824,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.4.1/ISSINOHO-AXPVMS-VUPDATE-T0004-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VUPDATE-T0004-1-1.PCSI",
+            "size": 3334144,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.4.1/ISSINOHO-X86VMS-VUPDATE-T0004-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.4.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.4.0",
+        "name": "vms-vupdate 0.4.0 for OpenVMS",
+        "published_at": "2026-12-05T00:18:00Z",
+        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.4.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VUPDATE-T0004-0-1.PCSI",
+            "size": 2637824,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.4.0/ISSINOHO-AXPVMS-VUPDATE-T0004-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VUPDATE-T0004-0-1.PCSI",
+            "size": 3325952,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.4.0/ISSINOHO-X86VMS-VUPDATE-T0004-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.4.0/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.3.1",
+        "name": "vms-vupdate 0.3.1 for OpenVMS",
+        "published_at": "2026-12-04T22:52:14Z",
+        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.3.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VUPDATE-T0003-1-1.PCSI",
+            "size": 2621440,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.3.1/ISSINOHO-AXPVMS-VUPDATE-T0003-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VUPDATE-T0003-1-1.PCSI",
+            "size": 3301376,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.3.1/ISSINOHO-X86VMS-VUPDATE-T0003-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.3.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.3.0",
+        "name": "vms-vupdate 0.3.0 for OpenVMS",
+        "published_at": "2026-12-04T21:59:39Z",
+        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.3.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VUPDATE-T0003-0-1.PCSI",
+            "size": 2613248,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.3.0/ISSINOHO-AXPVMS-VUPDATE-T0003-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VUPDATE-T0003-0-1.PCSI",
+            "size": 3301376,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.3.0/ISSINOHO-X86VMS-VUPDATE-T0003-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.3.0/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.2.0",
+        "name": "vms-vupdate 0.2.0 for OpenVMS",
+        "published_at": "2026-12-04T20:50:19Z",
+        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.2.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VUPDATE-T0002-0-1.PCSI",
+            "size": 2564096,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.2.0/ISSINOHO-AXPVMS-VUPDATE-T0002-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VUPDATE-T0002-0-1.PCSI",
+            "size": 3235840,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.2.0/ISSINOHO-X86VMS-VUPDATE-T0002-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.2.0/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.2",
+        "name": "vms-vupdate 0.1.2 for OpenVMS",
+        "published_at": "2026-12-01T11:20:32Z",
+        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.1.2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VUPDATE-T0001-2-1.PCSI",
+            "size": 2539520,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.2/ISSINOHO-AXPVMS-VUPDATE-T0001-2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VUPDATE-T0001-2-1.PCSI",
+            "size": 3211264,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.2/ISSINOHO-X86VMS-VUPDATE-T0001-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.1",
+        "name": "vms-vupdate 0.1.1 for OpenVMS",
+        "published_at": "2026-11-24T21:24:05Z",
+        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.1.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VUPDATE-T0001-1-1.PCSI",
+            "size": 2539520,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.1/ISSINOHO-AXPVMS-VUPDATE-T0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VUPDATE-T0001-1-1.PCSI",
+            "size": 3211264,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.1/ISSINOHO-X86VMS-VUPDATE-T0001-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.0",
+        "name": "vms-vupdate 0.1.0 for OpenVMS",
+        "published_at": "2026-11-21T12:48:12Z",
+        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.1.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VUPDATE-T0001-0-1.PCSI",
+            "size": 2531328,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.0/ISSINOHO-AXPVMS-VUPDATE-T0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VUPDATE-T0001-0-1.PCSI",
+            "size": 3211264,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.0/ISSINOHO-X86VMS-VUPDATE-T0001-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.0/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-vtop": [
+      {
+        "tag_name": "v0.1.1",
+        "name": "vms-vtop 0.1.1 for OpenVMS",
+        "published_at": "2026-11-09T08:57:14Z",
+        "html_url": "https://github.com/issinoho/vms-vtop/releases/tag/v0.1.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VTOP-T0001-1-1.PCSI",
+            "size": 172032,
+            "browser_download_url": "https://github.com/issinoho/vms-vtop/releases/download/v0.1.1/ISSINOHO-AXPVMS-VTOP-T0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-VTOP-T0001-1-1.PCSI",
+            "size": 286720,
+            "browser_download_url": "https://github.com/issinoho/vms-vtop/releases/download/v0.1.1/ISSINOHO-I64VMS-VTOP-T0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VTOP-T0001-1-1.PCSI",
+            "size": 188416,
+            "browser_download_url": "https://github.com/issinoho/vms-vtop/releases/download/v0.1.1/ISSINOHO-X86VMS-VTOP-T0001-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 306,
+            "browser_download_url": "https://github.com/issinoho/vms-vtop/releases/download/v0.1.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.0",
+        "name": "vms-vtop 0.1.0 for OpenVMS",
+        "published_at": "2026-10-26T20:03:37Z",
+        "html_url": "https://github.com/issinoho/vms-vtop/releases/tag/v0.1.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VTOP-T0001-0-1.PCSI",
+            "size": 286720,
+            "browser_download_url": "https://github.com/issinoho/vms-vtop/releases/download/v0.1.0/ISSINOHO-I64VMS-VTOP-T0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VTOP-T0001-0-1.PCSI",
+            "size": 188416,
+            "browser_download_url": "https://github.com/issinoho/vms-vtop/releases/download/v0.1.0/ISSINOHO-X86VMS-VTOP-T0001-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-vtop/releases/download/v0.1.0/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-vftp": [
+      {
+        "tag_name": "v0.1.2",
+        "name": "vms-vftp 0.1.2 for OpenVMS (security): x86-64",
+        "published_at": "2026-11-29T10:26:57Z",
+        "html_url": "https://github.com/issinoho/vms-vftp/releases/tag/v0.1.2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VFTP-T0001-2-1.PCSI",
+            "size": 942080,
+            "browser_download_url": "https://github.com/issinoho/vms-vftp/releases/download/v0.1.2/ISSINOHO-X86VMS-VFTP-T0001-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 102,
+            "browser_download_url": "https://github.com/issinoho/vms-vftp/releases/download/v0.1.2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.1",
+        "name": "vms-vftp 0.1.1 for OpenVMS",
+        "published_at": "2026-11-03T21:01:12Z",
+        "html_url": "https://github.com/issinoho/vms-vftp/releases/tag/v0.1.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VFTP-T0001-1-1.PCSI",
+            "size": 1163264,
+            "browser_download_url": "https://github.com/issinoho/vms-vftp/releases/download/v0.1.1/ISSINOHO-I64VMS-VFTP-T0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VFTP-T0001-1-1.PCSI",
+            "size": 942080,
+            "browser_download_url": "https://github.com/issinoho/vms-vftp/releases/download/v0.1.1/ISSINOHO-X86VMS-VFTP-T0001-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-vftp/releases/download/v0.1.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.0",
+        "name": "vms-vftp 0.1.0 for OpenVMS",
+        "published_at": "2026-11-03T20:20:41Z",
+        "html_url": "https://github.com/issinoho/vms-vftp/releases/tag/v0.1.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-VFTP-T0001-0-1.PCSI",
+            "size": 1163264,
+            "browser_download_url": "https://github.com/issinoho/vms-vftp/releases/download/v0.1.0/ISSINOHO-I64VMS-VFTP-T0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VFTP-T0001-0-1.PCSI",
+            "size": 942080,
+            "browser_download_url": "https://github.com/issinoho/vms-vftp/releases/download/v0.1.0/ISSINOHO-X86VMS-VFTP-T0001-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-vftp/releases/download/v0.1.0/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-rsync": [
+      {
+        "tag_name": "v20260730-vms1",
+        "name": "rsync for OpenVMS openrsync-20260730-vms1 (early test)",
+        "published_at": "2026-11-06T23:17:29Z",
+        "html_url": "https://github.com/issinoho/vms-rsync/releases/tag/v20260730-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-RSYNC-T0001-1-1.PCSI",
+            "size": 983040,
+            "browser_download_url": "https://github.com/issinoho/vms-rsync/releases/download/v20260730-vms1/ISSINOHO-I64VMS-RSYNC-T0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-RSYNC-T0001-1-1.PCSI",
+            "size": 688128,
+            "browser_download_url": "https://github.com/issinoho/vms-rsync/releases/download/v20260730-vms1/ISSINOHO-X86VMS-RSYNC-T0001-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 206,
+            "browser_download_url": "https://github.com/issinoho/vms-rsync/releases/download/v20260730-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-mariadb": [
+      {
+        "tag_name": "v11.4.14-vms1",
+        "name": "MariaDB 11.4.14 for OpenVMS (vms1, preview)",
+        "published_at": "2026-11-27T03:24:15Z",
+        "html_url": "https://github.com/issinoho/vms-mariadb/releases/tag/v11.4.14-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VMSMARIADB-V1104-14E1-1.PCSI",
+            "size": 210853888,
+            "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.14-vms1/ISSINOHO-X86VMS-VMSMARIADB-V1104-14E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 111,
+            "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.14-vms1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v11.4.13-vms3",
+        "name": "MariaDB 11.4.13 for OpenVMS (vms3, preview)",
+        "published_at": "2026-10-09T14:54:45Z",
+        "html_url": "https://github.com/issinoho/vms-mariadb/releases/tag/v11.4.13-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VMSMARIADB-V1104-13E3-1.PCSI",
+            "size": 209813504,
+            "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.13-vms3/ISSINOHO-X86VMS-VMSMARIADB-V1104-13E3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 111,
+            "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.13-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v11.4.13-vms2",
+        "name": "MariaDB 11.4.13 for OpenVMS (vms2, preview)",
+        "published_at": "2026-10-07T17:17:32Z",
+        "html_url": "https://github.com/issinoho/vms-mariadb/releases/tag/v11.4.13-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VMSMARIADB-V1104-13E2-1.PCSI",
+            "size": 209756160,
+            "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.13-vms2/ISSINOHO-X86VMS-VMSMARIADB-V1104-13E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 111,
+            "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.13-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v11.4.13-vms1",
+        "name": "MariaDB 11.4.13 for OpenVMS (vms1, preview)",
+        "published_at": "2026-10-05T19:12:39Z",
+        "html_url": "https://github.com/issinoho/vms-mariadb/releases/tag/v11.4.13-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VMSMARIADB-V1104-13E1-1.PCSI",
+            "size": 209723392,
+            "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.13-vms1/ISSINOHO-X86VMS-VMSMARIADB-V1104-13E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 111,
+            "browser_download_url": "https://github.com/issinoho/vms-mariadb/releases/download/v11.4.13-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-lighttpd": [
+      {
+        "tag_name": "v1.4.85-vms7",
+        "name": "lighttpd 1.4.85 for OpenVMS (vms7, security): x86-64 and Alpha",
+        "published_at": "2026-11-29T09:58:06Z",
+        "html_url": "https://github.com/issinoho/vms-lighttpd/releases/tag/v1.4.85-vms7",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-LIGHTTPD-V0104-85E7-1.PCSI",
+            "size": 1548288,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms7/ISSINOHO-AXPVMS-LIGHTTPD-V0104-85E7-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-LIGHTTPD-V0104-85E7-1.PCSI",
+            "size": 1589248,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms7/ISSINOHO-X86VMS-LIGHTTPD-V0104-85E7-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 218,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms7/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.4.85-vms6",
+        "name": "lighttpd 1.4.85 for OpenVMS (vms6): x86-64 and Alpha",
+        "published_at": "2026-11-26T19:05:04Z",
+        "html_url": "https://github.com/issinoho/vms-lighttpd/releases/tag/v1.4.85-vms6",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-LIGHTTPD-V0104-85E6-1.PCSI",
+            "size": 1548288,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms6/ISSINOHO-AXPVMS-LIGHTTPD-V0104-85E6-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-LIGHTTPD-V0104-85E6-1.PCSI",
+            "size": 1589248,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms6/ISSINOHO-X86VMS-LIGHTTPD-V0104-85E6-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 218,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms6/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.4.85-vms5",
+        "name": "lighttpd 1.4.85 for OpenVMS (vms5): x86-64 and Alpha",
+        "published_at": "2026-11-21T09:23:59Z",
+        "html_url": "https://github.com/issinoho/vms-lighttpd/releases/tag/v1.4.85-vms5",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-LIGHTTPD-V0104-85E5-1.PCSI",
+            "size": 1548288,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms5/ISSINOHO-AXPVMS-LIGHTTPD-V0104-85E5-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-LIGHTTPD-V0104-85E5-1.PCSI",
+            "size": 1581056,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms5/ISSINOHO-X86VMS-LIGHTTPD-V0104-85E5-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 218,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms5/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.4.85-vms4",
+        "name": "lighttpd 1.4.85 for OpenVMS (vms4): Alpha",
+        "published_at": "2026-11-14T18:36:10Z",
+        "html_url": "https://github.com/issinoho/vms-lighttpd/releases/tag/v1.4.85-vms4",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-LIGHTTPD-V0104-85E4-1.PCSI",
+            "size": 1540096,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms4/ISSINOHO-AXPVMS-LIGHTTPD-V0104-85E4-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 109,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms4/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.4.85-vms3",
+        "name": "lighttpd 1.4.85 for OpenVMS (vms3)",
+        "published_at": "2026-10-18T11:05:53Z",
+        "html_url": "https://github.com/issinoho/vms-lighttpd/releases/tag/v1.4.85-vms3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-LIGHTTPD-V0104-85E3-1.PCSI",
+            "size": 2449408,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms3/ISSINOHO-I64VMS-LIGHTTPD-V0104-85E3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-LIGHTTPD-V0104-85E3-1.PCSI",
+            "size": 1581056,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms3/ISSINOHO-X86VMS-LIGHTTPD-V0104-85E3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 218,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.4.85-vms2",
+        "name": "lighttpd 1.4.85 for OpenVMS (vms2, preview)",
+        "published_at": "2026-10-08T16:22:32Z",
+        "html_url": "https://github.com/issinoho/vms-lighttpd/releases/tag/v1.4.85-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-LIGHTTPD-V0104-85E2-1.PCSI",
+            "size": 2449408,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms2/ISSINOHO-I64VMS-LIGHTTPD-V0104-85E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-LIGHTTPD-V0104-85E2-1.PCSI",
+            "size": 1572864,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms2/ISSINOHO-X86VMS-LIGHTTPD-V0104-85E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 218,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.4.85-vms1",
+        "name": "lighttpd 1.4.85 for OpenVMS (vms1, preview)",
+        "published_at": "2026-10-08T11:36:55Z",
+        "html_url": "https://github.com/issinoho/vms-lighttpd/releases/tag/v1.4.85-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-LIGHTTPD-V0104-85E1-1.PCSI",
+            "size": 2441216,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms1/ISSINOHO-I64VMS-LIGHTTPD-V0104-85E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-LIGHTTPD-V0104-85E1-1.PCSI",
+            "size": 1572864,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms1/ISSINOHO-X86VMS-LIGHTTPD-V0104-85E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 218,
+            "browser_download_url": "https://github.com/issinoho/vms-lighttpd/releases/download/v1.4.85-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-php": [
+      {
+        "tag_name": "v8.5.13-vms1",
+        "name": "PHP 8.5.13 for OpenVMS (8.5.13-vms1, security)",
+        "published_at": "2026-11-27T12:08:42Z",
+        "html_url": "https://github.com/issinoho/vms-php/releases/tag/v8.5.13-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VMSPHP-V0805-13E1-1.PCSI",
+            "size": 48824320,
+            "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.13-vms1/ISSINOHO-X86VMS-VMSPHP-V0805-13E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 107,
+            "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.13-vms1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v8.5.12-vms2",
+        "name": "PHP 8.5.12 for OpenVMS (vms2): SQLite and PDO",
+        "published_at": "2026-10-23T10:37:01Z",
+        "html_url": "https://github.com/issinoho/vms-php/releases/tag/v8.5.12-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VMSPHP-V0805-12E2-1.PCSI",
+            "size": 48791552,
+            "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.12-vms2/ISSINOHO-X86VMS-VMSPHP-V0805-12E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 107,
+            "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.12-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v8.5.12-vms1",
+        "name": "PHP 8.5.12 for OpenVMS (vms1)",
+        "published_at": "2026-10-21T19:32:09Z",
+        "html_url": "https://github.com/issinoho/vms-php/releases/tag/v8.5.12-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VMSPHP-V0805-12E1-1.PCSI",
+            "size": 44040192,
+            "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.12-vms1/ISSINOHO-X86VMS-VMSPHP-V0805-12E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 107,
+            "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.12-vms1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v8.5.11-vms1",
+        "name": "PHP 8.5.11 for OpenVMS (vms1)",
+        "published_at": "2026-10-18T10:19:09Z",
+        "html_url": "https://github.com/issinoho/vms-php/releases/tag/v8.5.11-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VMSPHP-V0805-11E1-1.PCSI",
+            "size": 43909120,
+            "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.11-vms1/ISSINOHO-X86VMS-VMSPHP-V0805-11E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 107,
+            "browser_download_url": "https://github.com/issinoho/vms-php/releases/download/v8.5.11-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-steward": [
+      {
+        "tag_name": "v0.16.1",
+        "name": "Steward 0.16.1 for OpenVMS Alpha (early test)",
+        "published_at": "2026-11-14T18:36:12Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.16.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-STEWARD-T0016-1-1.PCSI",
+            "size": 761856,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.16.1/ISSINOHO-AXPVMS-STEWARD-T0016-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.16.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.16.0",
+        "name": "Steward 0.16.0 for OpenVMS x86-64 and IA64 (early test): licences, products, monitoring and the error log",
+        "published_at": "2026-10-23T10:42:56Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.16.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-STEWARD-T0016-0-1.PCSI",
+            "size": 1236992,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.16.0/ISSINOHO-I64VMS-STEWARD-T0016-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-STEWARD-T0016-0-1.PCSI",
+            "size": 811008,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.16.0/ISSINOHO-X86VMS-STEWARD-T0016-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.16.0/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.9.0",
+        "name": "Steward 0.9.0 for OpenVMS x86-64 (early test): processes, queues and system parameters",
+        "published_at": "2026-10-16T07:32:21Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.9.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-STEWARD-T0009-0-1.PCSI",
+            "size": 581632,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.9.0/ISSINOHO-X86VMS-STEWARD-T0009-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.9.0/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.6.2",
+        "name": "Steward 0.6.2 for OpenVMS x86-64 (early test): define and deassign logical names",
+        "published_at": "2026-10-15T12:16:51Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.6.2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-STEWARD-T0006-2-1.PCSI",
+            "size": 499712,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.6.2/ISSINOHO-X86VMS-STEWARD-T0006-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.6.2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.5.1",
+        "name": "Steward 0.5.1 for OpenVMS x86-64 (early test): logical names",
+        "published_at": "2026-10-13T16:12:30Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.5.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-STEWARD-T0005-1-1.PCSI",
+            "size": 466944,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.5.1/ISSINOHO-X86VMS-STEWARD-T0005-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.5.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.4.0",
+        "name": "Steward 0.4.0 for OpenVMS x86-64 (early test)",
+        "published_at": "2026-10-11T17:48:32Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.4.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-STEWARD-T0004-0-1.PCSI",
+            "size": 425984,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.4.0/ISSINOHO-X86VMS-STEWARD-T0004-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.4.0/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.3.1",
+        "name": "Steward 0.3.1 for OpenVMS (early test)",
+        "published_at": "2026-10-11T16:20:22Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.3.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-STEWARD-T0003-1-1.PCSI",
+            "size": 368640,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.3.1/ISSINOHO-X86VMS-STEWARD-T0003-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.3.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.3.0",
+        "name": "Steward 0.3.0 for OpenVMS (early test): create, copy and delete users",
+        "published_at": "2026-10-11T14:10:22Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.3.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-STEWARD-T0003-0-1.PCSI",
+            "size": 368640,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.3.0/ISSINOHO-X86VMS-STEWARD-T0003-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.3.0/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.2.0",
+        "name": "Steward 0.2.0 for OpenVMS (early test): the dashboard",
+        "published_at": "2026-10-11T09:07:42Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.2.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-STEWARD-T0002-0-1.PCSI",
+            "size": 352256,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.2.0/ISSINOHO-X86VMS-STEWARD-T0002-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.2.0/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.2",
+        "name": "Steward 0.1.2 for OpenVMS (early test)",
+        "published_at": "2026-10-11T08:42:08Z",
+        "html_url": "https://github.com/issinoho/vms-steward/releases/tag/v0.1.2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-STEWARD-T0001-2-1.PCSI",
+            "size": 319488,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.1.2/ISSINOHO-X86VMS-STEWARD-T0001-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 105,
+            "browser_download_url": "https://github.com/issinoho/vms-steward/releases/download/v0.1.2/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-beszel": [
+      {
+        "tag_name": "v0.21.1-vms2",
+        "name": "beszel agent 0.21.1 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-13T16:24:14Z",
+        "html_url": "https://github.com/issinoho/vms-beszel/releases/tag/v0.21.1-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-BESZEL-V0021-1E2-1.PCSI",
+            "size": 409600,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.1-vms2/ISSINOHO-AXPVMS-BESZEL-V0021-1E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 106,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.1-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.21.1-vms1",
+        "name": "beszel agent 0.21.1 for OpenVMS (vms1): x86-64 and Integrity",
+        "published_at": "2026-10-23T21:15:41Z",
+        "html_url": "https://github.com/issinoho/vms-beszel/releases/tag/v0.21.1-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-BESZEL-V0021-1E1-1.PCSI",
+            "size": 450560,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.1-vms1/ISSINOHO-I64VMS-BESZEL-V0021-1E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-BESZEL-V0021-1E1-1.PCSI",
+            "size": 385024,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.1-vms1/ISSINOHO-X86VMS-BESZEL-V0021-1E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 212,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.1-vms1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.21.0-vms2",
+        "name": "beszel agent 0.21.0 for OpenVMS (vms2): x86-64 and Integrity",
+        "published_at": "2026-10-18T00:22:34Z",
+        "html_url": "https://github.com/issinoho/vms-beszel/releases/tag/v0.21.0-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-BESZEL-V0021-0E2-1.PCSI",
+            "size": 450560,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.0-vms2/ISSINOHO-I64VMS-BESZEL-V0021-0E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-BESZEL-V0021-0E2-1.PCSI",
+            "size": 385024,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.0-vms2/ISSINOHO-X86VMS-BESZEL-V0021-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 212,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.0-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.21.0-vms1",
+        "name": "beszel agent 0.21.0 for OpenVMS (vms1): x86-64 and Integrity",
+        "published_at": "2026-10-16T07:46:42Z",
+        "html_url": "https://github.com/issinoho/vms-beszel/releases/tag/v0.21.0-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-BESZEL-V0021-0E1-1.PCSI",
+            "size": 450560,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.0-vms1/ISSINOHO-I64VMS-BESZEL-V0021-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-BESZEL-V0021-0E1-1.PCSI",
+            "size": 385024,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.0-vms1/ISSINOHO-X86VMS-BESZEL-V0021-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 212,
+            "browser_download_url": "https://github.com/issinoho/vms-beszel/releases/download/v0.21.0-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vmsotel": [
+      {
+        "tag_name": "v0.1.1",
+        "name": "vmsotel 0.1.1 for OpenVMS: x86-64, Alpha and VAX",
+        "published_at": "2026-11-24T23:08:46Z",
+        "html_url": "https://github.com/issinoho/vmsotel/releases/tag/v0.1.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VMSOTEL-V0001-1-1.PCSI",
+            "size": 393216,
+            "browser_download_url": "https://github.com/issinoho/vmsotel/releases/download/v0.1.1/ISSINOHO-AXPVMS-VMSOTEL-V0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-VMS-VMSOTEL-V0001-1-1.PCSI",
+            "size": 155648,
+            "browser_download_url": "https://github.com/issinoho/vmsotel/releases/download/v0.1.1/ISSINOHO-VMS-VMSOTEL-V0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VMSOTEL-V0001-1-1.PCSI",
+            "size": 401408,
+            "browser_download_url": "https://github.com/issinoho/vmsotel/releases/download/v0.1.1/ISSINOHO-X86VMS-VMSOTEL-V0001-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 312,
+            "browser_download_url": "https://github.com/issinoho/vmsotel/releases/download/v0.1.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.0",
+        "name": "vmsotel 0.1.0 for OpenVMS: x86-64, Integrity and VAX",
+        "published_at": "2026-11-02T00:33:12Z",
+        "html_url": "https://github.com/issinoho/vmsotel/releases/tag/v0.1.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VMSOTEL-V0001-0-1.PCSI",
+            "size": 385024,
+            "browser_download_url": "https://github.com/issinoho/vmsotel/releases/download/v0.1.0/ISSINOHO-AXPVMS-VMSOTEL-V0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-VMSOTEL-V0001-0-1.PCSI",
+            "size": 671744,
+            "browser_download_url": "https://github.com/issinoho/vmsotel/releases/download/v0.1.0/ISSINOHO-I64VMS-VMSOTEL-V0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-VMS-VMSOTEL-V0001-0-1.PCSI",
+            "size": 147456,
+            "browser_download_url": "https://github.com/issinoho/vmsotel/releases/download/v0.1.0/ISSINOHO-VMS-VMSOTEL-V0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VMSOTEL-V0001-0-1.PCSI",
+            "size": 376832,
+            "browser_download_url": "https://github.com/issinoho/vmsotel/releases/download/v0.1.0/ISSINOHO-X86VMS-VMSOTEL-V0001-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 417,
+            "browser_download_url": "https://github.com/issinoho/vmsotel/releases/download/v0.1.0/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vmsnotify": [
+      {
+        "tag_name": "v0.1.0",
+        "name": "vmsnotify 0.1.0 for OpenVMS: x86-64, IA64 and Alpha",
+        "published_at": "2026-11-14T09:03:18Z",
+        "html_url": "https://github.com/issinoho/vmsnotify/releases/tag/v0.1.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VMSNOTIFY-V0001-0-1.PCSI",
+            "size": 417792,
+            "browser_download_url": "https://github.com/issinoho/vmsnotify/releases/download/v0.1.0/ISSINOHO-AXPVMS-VMSNOTIFY-V0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-VMSNOTIFY-V0001-0-1.PCSI",
+            "size": 622592,
+            "browser_download_url": "https://github.com/issinoho/vmsnotify/releases/download/v0.1.0/ISSINOHO-I64VMS-VMSNOTIFY-V0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VMSNOTIFY-V0001-0-1.PCSI",
+            "size": 425984,
+            "browser_download_url": "https://github.com/issinoho/vmsnotify/releases/download/v0.1.0/ISSINOHO-X86VMS-VMSNOTIFY-V0001-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 321,
+            "browser_download_url": "https://github.com/issinoho/vmsnotify/releases/download/v0.1.0/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-hass": [
+      {
+        "tag_name": "v0.1.4",
+        "name": "vms-hass 0.1.4 for OpenVMS",
+        "published_at": "2026-12-01T12:04:39Z",
+        "html_url": "https://github.com/issinoho/vms-hass/releases/tag/v0.1.4",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-HASS-V0001-4-1.PCSI",
+            "size": 212992,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.4/ISSINOHO-AXPVMS-HASS-V0001-4-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-VMS-HASS-V0001-4-1.PCSI",
+            "size": 114688,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.4/ISSINOHO-VMS-HASS-V0001-4-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-HASS-V0001-4-1.PCSI",
+            "size": 212992,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.4/ISSINOHO-X86VMS-HASS-V0001-4-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 303,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.4/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.3",
+        "name": "vms-hass 0.1.3 for OpenVMS",
+        "published_at": "2026-11-24T23:51:16Z",
+        "html_url": "https://github.com/issinoho/vms-hass/releases/tag/v0.1.3",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-HASS-V0001-3-1.PCSI",
+            "size": 212992,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.3/ISSINOHO-AXPVMS-HASS-V0001-3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-VMS-HASS-V0001-3-1.PCSI",
+            "size": 114688,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.3/ISSINOHO-VMS-HASS-V0001-3-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-HASS-V0001-3-1.PCSI",
+            "size": 204800,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.3/ISSINOHO-X86VMS-HASS-V0001-3-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 303,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.3/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.2",
+        "name": "vms-hass 0.1.2 for OpenVMS",
+        "published_at": "2026-11-10T21:33:13Z",
+        "html_url": "https://github.com/issinoho/vms-hass/releases/tag/v0.1.2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-HASS-V0001-2-1.PCSI",
+            "size": 212992,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.2/ISSINOHO-AXPVMS-HASS-V0001-2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-HASS-V0001-2-1.PCSI",
+            "size": 286720,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.2/ISSINOHO-I64VMS-HASS-V0001-2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-VMS-HASS-V0001-2-1.PCSI",
+            "size": 114688,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.2/ISSINOHO-VMS-HASS-V0001-2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-HASS-V0001-2-1.PCSI",
+            "size": 204800,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.2/ISSINOHO-X86VMS-HASS-V0001-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 405,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.1",
+        "name": "vms-hass 0.1.1 for OpenVMS",
+        "published_at": "2026-11-09T08:57:22Z",
+        "html_url": "https://github.com/issinoho/vms-hass/releases/tag/v0.1.1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-HASS-V0001-1-1.PCSI",
+            "size": 204800,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.1/ISSINOHO-AXPVMS-HASS-V0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-HASS-V0001-1-1.PCSI",
+            "size": 270336,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.1/ISSINOHO-I64VMS-HASS-V0001-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-HASS-V0001-1-1.PCSI",
+            "size": 196608,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.1/ISSINOHO-X86VMS-HASS-V0001-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 306,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.0",
+        "name": "vms-hass 0.1.0 for OpenVMS",
+        "published_at": "2026-11-03T21:17:30Z",
+        "html_url": "https://github.com/issinoho/vms-hass/releases/tag/v0.1.0",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-HASS-V0001-0-1.PCSI",
+            "size": 270336,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.0/ISSINOHO-I64VMS-HASS-V0001-0-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-HASS-V0001-0-1.PCSI",
+            "size": 196608,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.0/ISSINOHO-X86VMS-HASS-V0001-0-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-hass/releases/download/v0.1.0/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-pcre2": [
+      {
+        "tag_name": "v10.49-vms2",
+        "name": "PCRE2 10.49 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-14T18:36:06Z",
+        "html_url": "https://github.com/issinoho/vms-pcre2/releases/tag/v10.49-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-PCRE2-V1049-2-1.PCSI",
+            "size": 2654208,
+            "browser_download_url": "https://github.com/issinoho/vms-pcre2/releases/download/v10.49-vms2/ISSINOHO-AXPVMS-PCRE2-V1049-2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 103,
+            "browser_download_url": "https://github.com/issinoho/vms-pcre2/releases/download/v10.49-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v10.49-vms1",
+        "name": "PCRE2 10.49 for OpenVMS (vms1)",
+        "published_at": "2026-10-03T14:00:22Z",
+        "html_url": "https://github.com/issinoho/vms-pcre2/releases/tag/v10.49-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-PCRE2-V1049-1-1.PCSI",
+            "size": 3956736,
+            "browser_download_url": "https://github.com/issinoho/vms-pcre2/releases/download/v10.49-vms1/ISSINOHO-I64VMS-PCRE2-V1049-1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-PCRE2-V1049-1-1.PCSI",
+            "size": 2891776,
+            "browser_download_url": "https://github.com/issinoho/vms-pcre2/releases/download/v10.49-vms1/ISSINOHO-X86VMS-PCRE2-V1049-1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 206,
+            "browser_download_url": "https://github.com/issinoho/vms-pcre2/releases/download/v10.49-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-zlib": [
+      {
+        "tag_name": "v1.4-vms1",
+        "name": "zlib 1.4 for OpenVMS (vms1)",
+        "published_at": "2026-11-26T15:33:43Z",
+        "html_url": "https://github.com/issinoho/vms-zlib/releases/tag/v1.4-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-ZLIB-V0104-0E1-1.PCSI",
+            "size": 753664,
+            "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.4-vms1/ISSINOHO-AXPVMS-ZLIB-V0104-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-ZLIB-V0104-0E1-1.PCSI",
+            "size": 966656,
+            "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.4-vms1/ISSINOHO-I64VMS-ZLIB-V0104-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-ZLIB-V0104-0E1-1.PCSI",
+            "size": 811008,
+            "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.4-vms1/ISSINOHO-X86VMS-ZLIB-V0104-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 312,
+            "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.4-vms1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.3.2-vms1",
+        "name": "zlib 1.3.2 for OpenVMS (vms1)",
+        "published_at": "2026-10-03T22:27:54Z",
+        "html_url": "https://github.com/issinoho/vms-zlib/releases/tag/v1.3.2-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-ZLIB-V0103-2E1-1.PCSI",
+            "size": 802816,
+            "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.3.2-vms1/ISSINOHO-AXPVMS-ZLIB-V0103-2E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-ZLIB-V0103-2E1-1.PCSI",
+            "size": 1007616,
+            "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.3.2-vms1/ISSINOHO-I64VMS-ZLIB-V0103-2E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-VMS-ZLIB-V0103-2E1-1.PCSI",
+            "size": 450560,
+            "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.3.2-vms1/ISSINOHO-VMS-ZLIB-V0103-2E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-ZLIB-V0103-2E1-1.PCSI",
+            "size": 843776,
+            "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.3.2-vms1/ISSINOHO-X86VMS-ZLIB-V0103-2E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 413,
+            "browser_download_url": "https://github.com/issinoho/vms-zlib/releases/download/v1.3.2-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-libxml2": [
+      {
+        "tag_name": "v2.15.4-vms1",
+        "name": "libxml2 2.15.4 for OpenVMS (vms1)",
+        "published_at": "2026-10-09T07:12:52Z",
+        "html_url": "https://github.com/issinoho/vms-libxml2/releases/tag/v2.15.4-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-LIBXML2-V0215-4E1-1.PCSI",
+            "size": 5382144,
+            "browser_download_url": "https://github.com/issinoho/vms-libxml2/releases/download/v2.15.4-vms1/ISSINOHO-X86VMS-LIBXML2-V0215-4E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 107,
+            "browser_download_url": "https://github.com/issinoho/vms-libxml2/releases/download/v2.15.4-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-sqlite": [
+      {
+        "tag_name": "v3.54.1-vms1",
+        "name": "SQLite 3.54.1 for OpenVMS (vms1)",
+        "published_at": "2026-10-23T11:07:07Z",
+        "html_url": "https://github.com/issinoho/vms-sqlite/releases/tag/v3.54.1-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-VMSSQLITE-V0354-1E1-1.PCSI",
+            "size": 7692288,
+            "browser_download_url": "https://github.com/issinoho/vms-sqlite/releases/download/v3.54.1-vms1/ISSINOHO-X86VMS-VMSSQLITE-V0354-1E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 109,
+            "browser_download_url": "https://github.com/issinoho/vms-sqlite/releases/download/v3.54.1-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-bzip2": [
+      {
+        "tag_name": "v1.0.8-vms2",
+        "name": "bzip2 1.0.8 for OpenVMS (vms2)",
+        "published_at": "2026-12-08T10:20:37Z",
+        "html_url": "https://github.com/issinoho/vms-bzip2/releases/tag/v1.0.8-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-BZIP2-V0100-8E2-1.PCSI",
+            "size": 679936,
+            "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms2/ISSINOHO-AXPVMS-BZIP2-V0100-8E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-BZIP2-V0100-8E2-1.PCSI",
+            "size": 614400,
+            "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms2/ISSINOHO-X86VMS-BZIP2-V0100-8E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.0.8-vms1",
+        "name": "bzip2 1.0.8 for OpenVMS (vms1)",
+        "published_at": "2026-10-05T12:45:01Z",
+        "html_url": "https://github.com/issinoho/vms-bzip2/releases/tag/v1.0.8-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-BZIP2-V0100-8E1-1.PCSI",
+            "size": 679936,
+            "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms1/ISSINOHO-AXPVMS-BZIP2-V0100-8E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-I64VMS-BZIP2-V0100-8E1-1.PCSI",
+            "size": 933888,
+            "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms1/ISSINOHO-I64VMS-BZIP2-V0100-8E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-VMS-BZIP2-V0100-8E1-1.PCSI",
+            "size": 376832,
+            "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms1/ISSINOHO-VMS-BZIP2-V0100-8E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-BZIP2-V0100-8E1-1.PCSI",
+            "size": 614400,
+            "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms1/ISSINOHO-X86VMS-BZIP2-V0100-8E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 417,
+            "browser_download_url": "https://github.com/issinoho/vms-bzip2/releases/download/v1.0.8-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-xz": [
+      {
+        "tag_name": "v5.8.4-vms2",
+        "name": "XZ Utils 5.8.4 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-14T20:19:16Z",
+        "html_url": "https://github.com/issinoho/vms-xz/releases/tag/v5.8.4-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-XZ-V0508-4E2-1.PCSI",
+            "size": 2285568,
+            "browser_download_url": "https://github.com/issinoho/vms-xz/releases/download/v5.8.4-vms2/ISSINOHO-AXPVMS-XZ-V0508-4E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 102,
+            "browser_download_url": "https://github.com/issinoho/vms-xz/releases/download/v5.8.4-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v5.8.4-vms1",
+        "name": "XZ Utils 5.8.4 for OpenVMS (vms1)",
+        "published_at": "2026-10-05T12:45:14Z",
+        "html_url": "https://github.com/issinoho/vms-xz/releases/tag/v5.8.4-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-XZ-V0508-4E1-1.PCSI",
+            "size": 2400256,
+            "browser_download_url": "https://github.com/issinoho/vms-xz/releases/download/v5.8.4-vms1/ISSINOHO-I64VMS-XZ-V0508-4E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-XZ-V0508-4E1-1.PCSI",
+            "size": 2588672,
+            "browser_download_url": "https://github.com/issinoho/vms-xz/releases/download/v5.8.4-vms1/ISSINOHO-X86VMS-XZ-V0508-4E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 204,
+            "browser_download_url": "https://github.com/issinoho/vms-xz/releases/download/v5.8.4-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-zstd": [
+      {
+        "tag_name": "v1.6.0-vms2",
+        "name": "Zstandard 1.6.0 for OpenVMS (vms2)",
+        "published_at": "2026-12-08T10:20:34Z",
+        "html_url": "https://github.com/issinoho/vms-zstd/releases/tag/v1.6.0-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-ZSTD-V0106-0E2-1.PCSI",
+            "size": 3973120,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.6.0-vms2/ISSINOHO-AXPVMS-ZSTD-V0106-0E2-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-ZSTD-V0106-0E2-1.PCSI",
+            "size": 2949120,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.6.0-vms2/ISSINOHO-X86VMS-ZSTD-V0106-0E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.6.0-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.6.0-vms1",
+        "name": "Zstandard 1.6.0 for OpenVMS (vms1)",
+        "published_at": "2026-11-26T16:31:40Z",
+        "html_url": "https://github.com/issinoho/vms-zstd/releases/tag/v1.6.0-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-ZSTD-V0106-0E1-1.PCSI",
+            "size": 3973120,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.6.0-vms1/ISSINOHO-AXPVMS-ZSTD-V0106-0E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-ZSTD-V0106-0E1-1.PCSI",
+            "size": 2949120,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.6.0-vms1/ISSINOHO-X86VMS-ZSTD-V0106-0E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.6.0-vms1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.5.7-vms2",
+        "name": "Zstandard 1.5.7 for OpenVMS (vms2): Alpha",
+        "published_at": "2026-11-14T20:19:12Z",
+        "html_url": "https://github.com/issinoho/vms-zstd/releases/tag/v1.5.7-vms2",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-ZSTD-V0105-7E2-1.PCSI",
+            "size": 3923968,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.5.7-vms2/ISSINOHO-AXPVMS-ZSTD-V0105-7E2-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 104,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.5.7-vms2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.5.7-vms1",
+        "name": "Zstandard 1.5.7 for OpenVMS (vms1)",
+        "published_at": "2026-10-05T12:45:23Z",
+        "html_url": "https://github.com/issinoho/vms-zstd/releases/tag/v1.5.7-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-ZSTD-V0105-7E1-1.PCSI",
+            "size": 4726784,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.5.7-vms1/ISSINOHO-I64VMS-ZSTD-V0105-7E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-ZSTD-V0105-7E1-1.PCSI",
+            "size": 2908160,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.5.7-vms1/ISSINOHO-X86VMS-ZSTD-V0105-7E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 208,
+            "browser_download_url": "https://github.com/issinoho/vms-zstd/releases/download/v1.5.7-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-libssh2": [
+      {
+        "tag_name": "v1.11.1-vms1",
+        "name": "libssh2 1.11.1 for OpenVMS (vms1)",
+        "published_at": "2026-11-03T19:53:31Z",
+        "html_url": "https://github.com/issinoho/vms-libssh2/releases/tag/v1.11.1-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-I64VMS-LIBSSH2-V0111-1E1-1.PCSI",
+            "size": 1212416,
+            "browser_download_url": "https://github.com/issinoho/vms-libssh2/releases/download/v1.11.1-vms1/ISSINOHO-I64VMS-LIBSSH2-V0111-1E1-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-LIBSSH2-V0111-1E1-1.PCSI",
+            "size": 1155072,
+            "browser_download_url": "https://github.com/issinoho/vms-libssh2/releases/download/v1.11.1-vms1/ISSINOHO-X86VMS-LIBSSH2-V0111-1E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 214,
+            "browser_download_url": "https://github.com/issinoho/vms-libssh2/releases/download/v1.11.1-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-maven": [
+      {
+        "tag_name": "v3.9.16-vms1",
+        "name": "Apache Maven 3.9.16 for OpenVMS (vms1)",
+        "published_at": "2026-11-21T21:59:05Z",
+        "html_url": "https://github.com/issinoho/vms-maven/releases/tag/v3.9.16-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-MAVEN-V0309-16E1-1.PCSI",
+            "size": 10657792,
+            "browser_download_url": "https://github.com/issinoho/vms-maven/releases/download/v3.9.16-vms1/ISSINOHO-X86VMS-MAVEN-V0309-16E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 106,
+            "browser_download_url": "https://github.com/issinoho/vms-maven/releases/download/v3.9.16-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ],
+    "vms-ant": [
+      {
+        "tag_name": "v1.10.18-vms1",
+        "name": "Apache Ant 1.10.18 for OpenVMS (vms1)",
+        "published_at": "2026-11-22T22:43:25Z",
+        "html_url": "https://github.com/issinoho/vms-ant/releases/tag/v1.10.18-vms1",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-X86VMS-ANT-V0110-18E1-1.PCSI",
+            "size": 44285952,
+            "browser_download_url": "https://github.com/issinoho/vms-ant/releases/download/v1.10.18-vms1/ISSINOHO-X86VMS-ANT-V0110-18E1-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 104,
+            "browser_download_url": "https://github.com/issinoho/vms-ant/releases/download/v1.10.18-vms1/SHA256SUMS"
+          }
+        ]
+      }
+    ]
   }
 }
