@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T22:01:18Z",
+  "generated": "2026-12-10T16:38:47Z",
   "releases": {
     "vms-grep": [
       {
@@ -1393,6 +1393,31 @@
     ],
     "vms-vupdate": [
       {
+        "tag_name": "v0.4.4",
+        "name": "vms-vupdate 0.4.4 for OpenVMS",
+        "published_at": "2026-12-10T16:38:14Z",
+        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.4.4",
+        "draft": false,
+        "prerelease": false,
+        "assets": [
+          {
+            "name": "ISSINOHO-AXPVMS-VUPDATE-T0004-4-1.PCSI",
+            "size": 2637824,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.4.4/ISSINOHO-AXPVMS-VUPDATE-T0004-4-1.PCSI"
+          },
+          {
+            "name": "ISSINOHO-X86VMS-VUPDATE-T0004-4-1.PCSI",
+            "size": 3334144,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.4.4/ISSINOHO-X86VMS-VUPDATE-T0004-4-1.PCSI"
+          },
+          {
+            "name": "SHA256SUMS",
+            "size": 210,
+            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.4.4/SHA256SUMS"
+          }
+        ]
+      },
+      {
         "tag_name": "v0.4.3",
         "name": "vms-vupdate 0.4.3 for OpenVMS",
         "published_at": "2026-12-09T20:06:09Z",
@@ -1614,31 +1639,6 @@
             "name": "SHA256SUMS",
             "size": 210,
             "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.1/SHA256SUMS"
-          }
-        ]
-      },
-      {
-        "tag_name": "v0.1.0",
-        "name": "vms-vupdate 0.1.0 for OpenVMS",
-        "published_at": "2026-11-21T12:48:12Z",
-        "html_url": "https://github.com/issinoho/vms-vupdate/releases/tag/v0.1.0",
-        "draft": false,
-        "prerelease": false,
-        "assets": [
-          {
-            "name": "ISSINOHO-AXPVMS-VUPDATE-T0001-0-1.PCSI",
-            "size": 2531328,
-            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.0/ISSINOHO-AXPVMS-VUPDATE-T0001-0-1.PCSI"
-          },
-          {
-            "name": "ISSINOHO-X86VMS-VUPDATE-T0001-0-1.PCSI",
-            "size": 3211264,
-            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.0/ISSINOHO-X86VMS-VUPDATE-T0001-0-1.PCSI"
-          },
-          {
-            "name": "SHA256SUMS",
-            "size": 210,
-            "browser_download_url": "https://github.com/issinoho/vms-vupdate/releases/download/v0.1.0/SHA256SUMS"
           }
         ]
       }
